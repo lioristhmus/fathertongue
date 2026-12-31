@@ -1,24 +1,26 @@
 # fathertongue
 
-[English](README.md) · [画面で見る](SCREENSHOTS.md) · [Chrome拡張](#browser) · [プライバシー](PRIVACY.ja.md) · [開発者向け](BUILDING.md)
+[English](README.md) · **日本語** · [简体中文](README.zh.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md)
+
+[公式サイト](https://lioristhmus.github.io/fathertongue/ja.html) · [画面で見る](SCREENSHOTS.md) · [Chrome拡張](#browser) · [プライバシー](PRIVACY.ja.md) · [開発者向け](BUILDING.md)
 
 **知りたいことを、母語で。**
 
-気になる記事を選んで訳す。字幕のない動画を母語で聴く。思いついたことを声で書く。fathertongueは、この3つを自分のMacで使える無料のオープンソースアプリです。ローカルモデルは、翻訳する量や視聴時間に応じた料金がかかりません。
+気になる記事を選んで訳す。字幕のない動画を母語で聴く。思いついたことを声で書く。fathertongueは、この3つを自分のMacで使える無料のオープンソースアプリです。標準設定では、音声認識も翻訳もMacの中で行います。ローカルLLMを使えば、文字数や再生時間に応じた料金はかかりません。
 
-**0.30.4 · Appleシリコン搭載Mac · macOS 26以降 · 無料**
+**[0.30.4 Public Beta](https://github.com/lioristhmus/fathertongue/releases/tag/v0.30.4) · Appleシリコン搭載Mac · macOS 26以降 · 無料**
 
 Macアプリの表示言語は「設定」→「一般」→「アプリの表示言語」で32言語から選べます。「システム設定に合わせる」では、Macの優先言語を上から順に確認します。macOSのアクセス許可の画面と右クリックの「サービス」には、macOSが選ぶ言語が使われます。
 
 ## Mac版を入れる
 
-1. このリポジトリの **Releases → 0.30.4 → Assets** で **`fathertongue-0.30.4-mac-arm64.zip`** をダウンロードします。
+1. このリポジトリの **Releases → 0.30.4 → Assets** で [`fathertongue-0.30.4-mac-arm64.zip`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip) をダウンロードします。
 2. ZIPをダブルクリックして展開し、`fathertongue.app` を「アプリケーション」にドラッグします。
 3. 「アプリケーション」でfathertongueをダブルクリックします。「初期設定」が開いたら、母国語を選びましょう。
 
 ### 初回に開発元の確認が出たら
 
-Mac版は仮署名です。開発元の確認で起動が止まったら、入手先がこのリポジトリのReleasesで、ZIPが配布時のままか確認してください。照合には同じ場所にある `SHA256SUMS.txt` を使えます。
+Mac版は仮署名です。開発元の確認で起動が止まったら、入手先がこのリポジトリのReleasesで、ZIPが配布時のままか確認してください。照合には同じ場所にある [`SHA256SUMS.txt`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/SHA256SUMS.txt) を使えます。
 
 1. アプリを開こうとしたあと、Appleメニューから「システム設定」→「プライバシーとセキュリティ」を開きます。
 2. 「セキュリティ」にあるfathertongueの「開く」→「このまま開く」を選び、Macのログインパスワードで認証します。このボタンはアプリを開こうとしてから約1時間表示されます。[Appleの手順を見る](https://support.apple.com/ja-jp/guide/mac-help/mh40616/mac)
@@ -35,7 +37,7 @@ Mac版は仮署名です。開発元の確認で起動が止まったら、入�
 
 ほかのアプリで文章を選び、右クリックの「サービス」→「fathertongueで翻訳」から送ることもできます。アプリ内では⌘Tでテキスト翻訳を開きます。「モデルを比較」では、2つの訳と処理時間を見比べられます。
 
-[OpenClip](https://github.com/ganeshmshetty/openclip/releases/latest)を使っている方は、[専用プラグイン](docs/downloads/fathertongue-openclip-1.0.6.zip)を展開し、`fathertongue.openclipext` をダブルクリックして「インストール」を選びます。文章を選択し、ポップアップの本のアイコンを押すと、fathertongueで訳文を読めます。
+[OpenClip](https://github.com/ganeshmshetty/openclip/releases/latest)を使っている方は、[専用プラグイン](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip)を展開し、`fathertongue.openclipext` をダブルクリックして「インストール」を選びます。文章を選択し、ポップアップの本のアイコンを押すと、fathertongueで訳文を読めます。
 
 ### PLaMoとChatGPTで同じ文章を訳す
 
@@ -67,9 +69,10 @@ Mac版は仮署名です。開発元の確認で起動が止まったら、入�
 別の言語で書きたいときは、[音声入力中の小さなウインドウ](docs/assets/ja/hud.png)で「翻訳して入力」をオンにして言語を選びます。よく使う人名は辞書に、定型文は[スニペット](docs/assets/ja/snippets.png)に登録できます。どちらもファイルで読み込み・書き出しができます。
 
 <a id="browser"></a>
+
 ## Chromeでページを訳す
 
-1. Macアプリを起動しておきます。Releasesの同じ版から **`fathertongue-extension-0.30.4.zip`** をダウンロードして展開し、`extension` フォルダを「書類」などに置きます。
+1. Macアプリを起動しておきます。Releasesの同じ版から [`fathertongue-extension-0.30.4.zip`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-extension-0.30.4.zip) をダウンロードして展開し、`extension` フォルダを「書類」などに置きます。
 2. Chrome 120以降で `chrome://extensions` を開き、「デベロッパー モード」をオンにします。「パッケージ化されていない拡張機能を読み込む」を押し、`manifest.json` が入った `extension` フォルダを選びます。
 3. 拡張をツールバーに固定し、「設定」→「Macに接続」を押します。ブラウザとMacの確認コードが一致したら、Macで「許可」を押します。連携に必要なサーバーはMacアプリが起動します。
 4. 読みたいページを再読み込みし、[拡張](docs/assets/ja/extension.png)で「このページを翻訳」を押します。原文と訳文を並べるか、訳文に置き換えるかを選べます。

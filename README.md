@@ -1,24 +1,26 @@
 # fathertongue
 
-[日本語](README.ja.md) · [Screenshots](SCREENSHOTS.md) · [Chrome extension](#browser) · [Privacy](PRIVACY.md) · [For developers](BUILDING.md)
+**English** · [日本語](README.ja.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md)
+
+[Website](https://lioristhmus.github.io/fathertongue/) · [Screenshots](SCREENSHOTS.md) · [Chrome extension](#browser) · [Privacy](PRIVACY.md) · [For developers](BUILDING.md)
 
 **Explore in your own language.**
 
-Translate a passage, listen to a video even when it has no captions, or dictate a thought into your notes. fathertongue is a free, open-source Mac app. Local models run on your Mac with no per-character or per-minute fees.
+Translate a passage, listen to a video even when it has no captions, or dictate a thought into your notes. fathertongue is a free, open-source Mac app. By default, speech recognition and translation run on your Mac. With local language models (LLMs), there are no per-character or per-minute fees.
 
-**0.30.4 · Apple silicon · macOS 26 or later · Free**
+**[0.30.4 Public Beta](https://github.com/lioristhmus/fathertongue/releases/tag/v0.30.4) · Apple silicon · macOS 26 or later · Free**
 
 Choose from 32 display languages in **Settings → General → App Language**. **Match System Settings** follows the order of your preferred languages. macOS chooses the language for permission prompts and the Services menu.
 
 ## Install the Mac app
 
-1. In this repository, open **Releases → 0.30.4 → Assets** and download **`fathertongue-0.30.4-mac-arm64.zip`**.
+1. In this repository, open **Releases → 0.30.4 → Assets** and download [`fathertongue-0.30.4-mac-arm64.zip`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip).
 2. Double-click the ZIP in Finder. Drag `fathertongue.app` into Applications.
 3. Double-click fathertongue in Applications. In Setup, choose your native language.
 
 ### If macOS asks you to verify the developer
 
-The Mac app uses an ad hoc signature. If macOS blocks the first launch during developer verification, confirm you have an unmodified copy from this repository’s Releases page. Use `SHA256SUMS.txt` from the same release to check the ZIP.
+The Mac app uses an ad hoc signature. If macOS blocks the first launch during developer verification, confirm you have an unmodified copy from this repository’s Releases page. Use [`SHA256SUMS.txt`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/SHA256SUMS.txt) from the same release to check the ZIP.
 
 1. After trying to open the app, go to Apple menu → System Settings → Privacy & Security.
 2. Under Security, choose **Open** beside fathertongue, then **Open Anyway** and authenticate with your Mac login password. The button is available for about an hour after the launch attempt. [Apple’s instructions](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
@@ -35,7 +37,7 @@ In [Setup](docs/assets/en/setup.png), choose English as your native language and
 
 You can also select text in another app and choose **Translate with fathertongue** from the Services menu. Press ⌘T in fathertongue to open Text Translation. Choose **Compare Models** to see two translations and how long each one took.
 
-If you use [OpenClip](https://github.com/ganeshmshetty/openclip/releases/latest), unzip the [fathertongue plugin](docs/downloads/fathertongue-openclip-1.0.6.zip), double-click `fathertongue.openclipext` and choose **Install**. Select a passage and click the book icon in the pop-up to see its translation in fathertongue.
+If you use [OpenClip](https://github.com/ganeshmshetty/openclip/releases/latest), unzip the [fathertongue plugin](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip), double-click `fathertongue.openclipext` and choose **Install**. Select a passage and click the book icon in the pop-up to see its translation in fathertongue.
 
 ### Compare PLaMo with ChatGPT
 
@@ -67,9 +69,10 @@ Listen to a video or podcast in your language, even when the recording has no ca
 To write in another language, choose **Translate and Insert** in the [dictation window](docs/assets/en/hud.png) while speaking and pick the language. Save names in your dictionary and reusable messages as [snippets](docs/assets/en/snippets.png). Import or export either collection as a file.
 
 <a id="browser"></a>
+
 ## Translate a page in Chrome
 
-1. Leave the Mac app running. From the same release, download **`fathertongue-extension-0.30.4.zip`**. Extract it and keep the `extension` folder somewhere permanent, such as Documents.
+1. Leave the Mac app running. From the same release, download [`fathertongue-extension-0.30.4.zip`](https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-extension-0.30.4.zip). Extract it and keep the `extension` folder somewhere permanent, such as Documents.
 2. In Chrome 120 or later, open `chrome://extensions`. Enable **Developer mode**, choose **Load unpacked** and select the `extension` folder containing `manifest.json`.
 3. Pin the extension. Open **Settings → Connect to Mac**. When the two codes match, click **Allow** on your Mac. The app starts the local server for you.
 4. Reload the page. Choose **Translate this page** in the [popup](docs/assets/en/extension.png). Read both languages side by side or replace the original on the page.
