@@ -1,0 +1,27 @@
+{
+  "identifier": "local.fathertongue.translate-selection",
+  "name": "fathertongue",
+  "version": "1.0.6",
+  "minOpenClipVersion": "1.11.0",
+  "author": "fathertongue",
+  "description": {
+    "ja": "選択した文章をfathertongueのテキスト翻訳で開きます。原文は変更しません。",
+    "en": "Open the selection in fathertongue for translation without replacing the original text.",
+    "fr": "Traduire la sélection dans fathertongue sans modifier le texte d’origine.",
+    "zh-Hans": "在 fathertongue 中翻译所选文本，保留原文。",
+    "zh-Hant": "在 fathertongue 中翻譯所選文字，保留原文。"
+  },
+  "keywords": ["fathertongue", "translate", "翻訳", "テキスト翻訳"],
+  "action": {
+    "title": {
+      "ja": "fathertongueで翻訳",
+      "en": "Translate with fathertongue",
+      "fr": "Traduire avec fathertongue",
+      "zh-Hans": "用 fathertongue 翻译",
+      "zh-Hant": "用 fathertongue 翻譯"
+    },
+    "icon": "icon.svg",
+    "type": "service",
+    "serviceName": "Translate with fathertongue"
+  }
+}

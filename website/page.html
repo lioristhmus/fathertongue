@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="$tag">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>fathertongue — $title</title>
+  <meta name="description" content="$description">
+  <link rel="icon" sizes="16x16" type="image/png" href="assets/favicon-16.png">
+  <link rel="icon" sizes="32x32" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/app.png">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  $alternates
+  <link rel="stylesheet" href="assets/site.css">
+  <noscript><style>
+    #menu,.tabs,#zoom {display:none}
+    .toolbar {display:block;text-align:center}
+    .feature [role=tabpanel][hidden] {display:block!important;margin-top:40px}
+    @media(max-width:900px){
+      header {position:static}
+      header .wrapper {flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}
+      #links {display:flex;order:3;width:100%;position:static;gap:6px 16px;flex-wrap:wrap;box-shadow:none;border:none;padding:8px 0 10px}
+      #links a {padding:2px 0;font-size:13px;border:none}
+    }
+  </style></noscript>
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">$skip</a>
+  <header><div class="wrapper">
+    <a class="brand" href="#top" aria-label="fathertongue · $back"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="$menu"><svg class="i-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <nav aria-label="$menu" id="links">
+      <a href="#how">$how</a><a href="#models">$models</a><a href="#setup">$setup</a><a href="#faq">$faq</a>
+    </nav>
+    <details id="locale">
+      <summary aria-label="$language · $label"><svg class="i-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4.2" ry="9.7"/><path d="M2.5 12h19"/></svg><span>$label</span><svg class="i-select" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="choices">
+          $choices
+      </div>
+    </details>
+  </div></header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>$title</h1>
+      <p><span>$lead_text</span> <span>$lead_audio</span> <span>$lead_voice</span></p>
+      <p class="on-device"><span>$local_translation</span> <span>$on_device</span></p>
+      <div class="acquire"><a class="download" $mac_link>$get_mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>$free<span class="req-dot"> · </span><span class="req">$requires</span></span></div>
+    </section>
+
+    <section id="sample" class="feature" aria-label="$screens">
+      <div class="toolbar">
+        <span class="screen-label">$screens</span>
+        <div class="tabs" role="tablist" aria-label="$screens">
+          <button type="button" role="tab" id="demo-text-tab" aria-controls="demo-text" aria-label="$text" aria-selected="true" tabindex="0"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg><span class="wide">$text</span><span class="narrow">$text_short</span></button>
+          <button type="button" role="tab" id="demo-audio-tab" aria-controls="demo-audio" aria-label="$audio" aria-selected="false" tabindex="-1"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg><span class="wide">$audio</span><span class="narrow">$audio_short</span></button>
+          <button type="button" role="tab" id="demo-voice-tab" aria-controls="demo-voice" aria-label="$voice" aria-selected="false" tabindex="-1"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg><span class="wide">$voice</span><span class="narrow">$voice_short</span></button>
+        </div>
+        <button id="zoom" aria-haspopup="dialog"><svg class="i-zoom" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M15.5 15.5 22 22M7 10h6m-3-3v6"/></svg>$zoom</button>
+      </div>
+      <figure role="tabpanel" tabindex="0" id="demo-text" aria-labelledby="demo-text-tab">
+        <div class="shot">
+          <img src="assets/$code/text.png" width="2280" height="1408" alt="$text_alt" fetchpriority="high">
+        </div>
+        <figcaption>$text_caption <a class="go-how" href="#guide-text" aria-label="$how · $text">$see_guide<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-audio" aria-labelledby="demo-audio-tab" hidden>
+        <div class="shot">
+          <img src="assets/$code/audio.png" width="2280" height="1408" alt="$audio_alt" loading="lazy">
+        </div>
+        <figcaption>$audio_caption <a class="go-how" href="#guide-audio" aria-label="$how · $audio">$see_guide<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-voice" aria-labelledby="demo-voice-tab" hidden>
+        <div class="shot">
+          <img src="assets/$code/dictation.png" width="2280" height="1408" alt="$voice_alt" loading="lazy">
+          <img class="hud" src="assets/$code/hud.png" alt="" loading="lazy">
+        </div>
+        <figcaption>$voice_caption <a class="go-how" href="#guide-voice" aria-label="$how · $voice">$see_guide<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+    </section>
+
+    <section id="how" class="how">
+      <h2>$how</h2>
+      <div class="guides">
+        <article class="walk" id="guide-text" tabindex="-1" aria-labelledby="guide-text-heading">
+          <div class="feature-name"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>$text</div>
+          <h3 id="guide-text-heading">$text_title</h3>
+          <p>$text_steps</p>
+          <p>$text_more</p>
+          <div class="next"><a href="#setup-openclip">$openclip_guide</a><a href="#setup-extension">$text_link</a></div>
+        </article>
+        <article class="walk" id="guide-audio" tabindex="-1" aria-labelledby="guide-audio-heading">
+          <div class="feature-name"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>$audio</div>
+          <h3 id="guide-audio-heading">$audio_title</h3>
+          <p>$audio_steps</p>
+          <p>$audio_more</p>
+          <div class="next"><a href="#recordings">$audio_link</a><a href="#video">$video_link</a></div>
+        </article>
+        <article class="walk" id="guide-voice" tabindex="-1" aria-labelledby="guide-voice-heading">
+          <div class="feature-name"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg>$voice</div>
+          <h3 id="guide-voice-heading">$voice_title</h3>
+          <p>$voice_steps</p>
+          <p>$voice_more</p>
+          <div class="next"><a href="#dictionary">$voice_link</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="models" class="section split">
+      <div>
+        <h2>$model_title</h2>
+        <p>$model_first</p>
+        <p>$model_next</p>
+        <a class="subtle" href="#languages">$languages_link</a>
+      </div>
+      <div class="catalog">
+        <h3><svg class="i-grid" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>$examples</h3>
+        <dl>
+          <div><dt><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>$recognition</dt><dd>macOS · Whisper Large v3 Turbo · Haas-ja-v1.5</dd></div>
+          <div><dt><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>$translation</dt><dd>macOS · TranslateGemma 4B · PLaMo 3 Translate 2B</dd></div>
+          <div><dt><svg class="i-sound" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q6 7 0 14"/></svg>$speech</dt><dd>macOS · Supertonic 3</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section split" id="setup">
+      <div>
+        <h2>$setup</h2>
+        <p>$setup_intro</p>
+        <div class="acquire"><a class="download" $mac_link>$get_mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a></div>
+      </div>
+      <div class="steps" id="setup-mac"><ol>
+        <li><h3>$open_title</h3><p>$open_mac</p>
+          <details id="first-open" class="gate">
+            <summary>$open_question</summary>
+            <p>$open_verify <a href="https://support.apple.com/$apple/guide/mac-help/mh40616/mac">$apple_help</a></p>
+            <p>$open_warning <a href="https://support.apple.com/$apple/102445">$apple_warning</a></p>
+          </details>
+        </li>
+        <li><h3>$first_title</h3><p>$first_sentence</p></li>
+        <li><h3>$permissions</h3><p>$permissions_text</p></li>
+      </ol>
+        <details id="setup-extension" class="add-on">
+          <summary>$extension_title</summary>
+          <div class="acquire"><a class="download" $extension_link>$get_extension<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>Chrome 120+ · ZIP</span></div>
+          <ol>
+            <li><h3>$unzip</h3><p>$unzip_body</p></li>
+            <li><h3>$add_browser</h3><p><code>chrome://extensions</code><br>$load</p></li>
+            <li><h3>$pair</h3><p>$pair_body</p></li>
+          </ol>
+        </details>
+        <details id="setup-openclip" class="add-on">
+          <summary>$openclip_title</summary>
+          <div class="acquire">
+            <a class="download" $openclip_link>$download_openclip<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+            <span>v$openclip_version · ZIP · OpenClip $openclip_min+</span>
+          </div>
+          <ol>
+            <li><h3>$openclip_start</h3><p>$openclip_permissions</p>
+              <a class="subtle" href="https://github.com/ganeshmshetty/openclip/releases/latest" target="_blank" rel="noopener noreferrer">$openclip_host ↗</a>
+            </li>
+            <li><h3>$openclip_install</h3><p>$openclip_install_body</p></li>
+            <li><h3>$openclip_try</h3><p>$openclip_use</p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="section split" id="faq">
+      <h2>$faq</h2>
+      <div class="questions">
+        <details id="requirements"><summary>$req_q</summary><p>$req_a</p></details>
+        <details id="price"><summary>$price_q</summary><p>$price_a</p></details>
+        <details id="languages"><summary>$lang_q</summary><p>$lang_a</p><p>$lang_models</p></details>
+        <details id="audio"><summary>$audio_q</summary><p>$audio_a</p><p><a href="#guide-audio">$audio</a> · <a href="#setup-extension">$extension_title</a></p></details>
+        <details id="recordings"><summary>$record_q</summary><p>$record_a</p>
+          <ul class="recordings">
+            <li><a href="https://commons.wikimedia.org/wiki/File:White_House_Millennium_Lecture_Series_-_-2_-_Stephen_Hawking.webm" target="_blank" rel="noopener noreferrer">$hawking ↗</a><small>$hawking_note</small></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:1940_X_Ray_Physics_Documentary_By_William_D_Coolidge.webm" target="_blank" rel="noopener noreferrer">$coolidge ↗</a><small>$coolidge_note</small></li>
+          </ul>
+        </details>
+        <details id="video"><summary>$video_q</summary><p>$video_a</p><p>$video_again</p></details>
+        <details id="dictionary"><summary>$dict_q</summary><p>$dict_a</p></details>
+        <details id="privacy"><summary>$privacy_q</summary><p>$privacy_a</p><p>$privacy_cloud</p></details>
+        <details id="update"><summary>$update_q</summary><p>$update_a</p></details>
+      </div>
+    </section>
+    <section class="end">
+      <h2>$end</h2>
+      <a class="download" $mac_link>$get_mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrapper">
+    <div>
+      <a class="brand" href="#top" aria-label="fathertongue · $back"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+      <span>$free · <a href="assets/LICENSE.txt">MIT</a></span>
+      <a href="#privacy">$privacy</a>
+      <a class="back" href="#top" aria-label="$back"><svg class="i-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credits">
+      <details id="assets"><summary>$assets · $version</summary>
+        <p>$files</p>
+        <ul>
+          <li>$mac_app · <code>$mac_file</code></li>
+          <li>$extension · <code>$extension_file</code></li>
+          <li>$openclip_label · <a $openclip_link><code>$openclip_file</code></a></li>
+          <li>$checks · $checksum</li>
+        </ul>
+      </details>
+      <span lang="en">Built with PLaMo.</span>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="$screens">
+    <button type="button" id="close" aria-label="$close" title="$close"><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="scroll"><div class="shot"></div></div>
+  </dialog>
+</body>
+</html>

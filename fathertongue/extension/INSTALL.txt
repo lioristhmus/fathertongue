@@ -1,0 +1,109 @@
+fathertongue · Chrome 120+ · macOS 26+ · Apple silicon
+日本語の手順は下にあります。
+
+Connect to your Mac
+
+1. Open the matching Mac app from fathertongue on GitHub Releases. Leave it
+   running. It starts the local connection for you.
+2. Keep this extension folder (the one containing manifest.json) in Documents
+   or another permanent location.
+3. In Chrome, open chrome://extensions and enable Developer mode.
+   Choose Load unpacked and select the extension folder.
+4. Pin fathertongue from Chrome’s Extensions menu. In the popup, open Settings
+   and choose Connect to Mac. When the codes match, choose Allow on the Mac.
+5. Reload a page, click the icon and choose Translate this page.
+   Start with macOS translation. Choose which sites to translate automatically.
+
+Listen to a video
+
+1. Play a video on YouTube or X with captions on. Keep the video in view.
+   The extension uses the largest visible video that’s playing.
+2. To keep translations, select the save option before starting each session.
+   Follow the site’s terms and use material you may translate and save.
+3. Choose Start dubbing. Your Mac reads current captions. Seek to hear another
+   passage. After a detected YouTube ad, keep captions on for automatic resumption
+   when the same video and its captions return.
+4. To change the save setting, stop dubbing, select your preference and restart.
+   In Watch history on the Mac, star a line, jump to it or delete a note.
+   To reuse matching translations, turn on saving again when you rewatch.
+
+For a local video, choose Open video and subtitles… and select a video the
+browser can play and a UTF-8 SRT or WebVTT file (up to 4 MiB). Confirm your
+rights to the files. Pick a title if you like. To revisit a saved video, open
+the same pair of files and select saving again.
+
+Choose languages, voice and original volume under Caption dubbing on your Mac.
+For audio-based translation, open Audio Translation in the Mac app.
+
+Privacy and models
+
+The extension connects to the Mac at 127.0.0.1. Automatic page translation and
+cloud sharing start off. If you choose cloud translation and approve sending
+text, the selected provider receives it. Dubbing sends visible captions and
+playback state to this Mac. Saving also sends a YouTube ID and available title,
+an X post ID and video index, or a local file fingerprint and optional title.
+Local videos play in Chrome. Manage stored notes in Watch history and older
+speech files in Usage statistics → Audio cache. Manage exports separately.
+
+Built with PLaMo. Review terms in the Mac model catalog before choosing
+additional models. Identify Supertonic 3 audio as AI-generated when sharing it.
+
+Update or remove
+
+Replace the extension folder with a fresh copy from the new ZIP at the same
+location. In chrome://extensions, click Reload for fathertongue. Reload your
+open pages. Reconnect if prompted. To uninstall, choose Remove there.
+
+────────────────────────────────────────
+
+Macに接続する
+
+1. GitHub Releasesで同じ版のMacアプリを入手し、起動しておきます。
+   連携に必要なサーバーはMacアプリが起動します。
+2. このファイルと manifest.json が入った extension フォルダを「書類」などに置きます。
+3. Chromeで chrome://extensions を開き、「デベロッパー モード」をオンにします。
+   「パッケージ化されていない拡張機能を読み込む」を押し、extension を選びます。
+4. 拡張機能のメニューでfathertongueを固定します。アイコンをクリックし、
+   「設定」→「Macに接続」を押します。両方の確認コードが一致したらMacで「許可」を押します。
+5. 読みたいページを再読み込みし、拡張で「このページを翻訳」を押します。
+   まずはmacOS標準翻訳で試しましょう。自動翻訳するサイトも選べます。
+
+動画を聞く
+
+1. YouTubeやXで字幕をオンにして動画を再生します。再生中の動画のうち、
+   画面内で最も大きく表示されているものが対象です。
+2. 対訳を残すときは、開始前に「今回の視聴履歴と対訳をこのMacに保存する」を選びます。
+   サイトの利用条件に沿って、翻訳や保存が認められた素材を使ってください。
+3. 「吹き替えを開始」を押します。再生中の字幕をMacが訳して読み上げます。
+   再生位置を動かすと、その位置の字幕から続きます。YouTubeで広告を検出したら、
+   字幕をオンにしたままにすると、元の動画と字幕に戻ったところで再開します。
+4. 保存の設定を変更するときは、吹き替えを停止して選び直します。保存した発言には
+   Macの「視聴履歴」で星を付けて、その時刻に戻れます。再視聴の際も保存を選ぶと、
+   条件の合う区間で前回の訳を使えます。
+
+手元の動画は「動画と字幕ファイルを開く…」から、ブラウザで再生できる動画と、
+UTF-8のSRTまたはWebVTTファイル（4 MiBまで）を選びます。利用・翻訳の権利を
+確認し、必要に応じてノート名を付けます。後で同じ2ファイルを開き、保存を選ぶと
+前回の対訳を再利用できます。
+
+言語・声・原音の音量はMacの「字幕の吹き替え」で設定します。
+再生音から訳すときは、Macの「音声翻訳」を開きます。
+
+データとモデル
+
+拡張は 127.0.0.1 でMacアプリと接続します。ページの自動翻訳と本文の外部送信は
+最初はオフです。クラウド翻訳を選んで本文の送信を許可すると、翻訳する文章が
+選択先のサービスに届きます。吹き替えでは字幕と再生状態をMacに渡します。
+保存を選ぶと、YouTubeの動画IDと取得できたタイトル、Xの投稿IDと動画番号、
+または手元のファイルの識別情報と任意のノート名も渡します。動画はブラウザで再生します。
+対訳は「視聴履歴」、旧版の合成音声は「利用統計」の「音声キャッシュ」で整理します。
+書き出したファイルは保存先で管理します。
+
+Built with PLaMo。追加モデルの利用条件はMacのモデルカタログで確認します。
+Supertonic 3の音声を共有するときはAI合成音声であることを明示してください。
+
+更新と削除
+
+元の extension フォルダを同じ場所で新しい版に置き換え、chrome://extensions で
+fathertongueの再読み込みボタンを押します。開いているページも再読み込みし、
+接続を求められたら「Macに接続」を押します。拡張を外すときは「削除」を選びます。

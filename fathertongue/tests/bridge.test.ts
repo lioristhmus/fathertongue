@@ -1,0 +1,75 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { randomUUID } from 'node:crypto';
+import { digest } from '../server/src/auth.ts';
+import { pairing } from '../server/src/bridge.ts';
+import { createApp } from '../server/src/http.ts';
+import { lock } from '../server/src/lock.ts';
+import { Budget } from '../server/src/budget.ts';
+import { Jobs } from '../server/src/jobs.ts';
+import { AuthConfig } from '../server/src/config.ts';
+import type { Translator } from '../server/src/openai.ts';
+
+const a = 'a'.repeat(32), b = 'b'.repeat(32);
+const token = 'x'.repeat(43), other = 'z'.repeat(43);
+const request = { extensionId: b, client: randomUUID(), tokenHash: digest(token) };
+test('only the app can approve a matching extension, approval survives restart and stays scoped', async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'ft-pair-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  let approvals = 0;
+  const start = async (auth?: AuthConfig) => {
+    const jobs = new Jobs(Budget.local(), { ready: () => true } as Translator);
+    const server = createApp(auth, jobs, { pair: pairing(dir, async () => { approvals++; return true; }) });
+    await new Promise<void>(r => server.listen(0, '127.0.0.1', r));
+    t.after(() => {server.close();});
+    const port = (server.address() as { port: number }).port;
+    return async (origin: string, payload?: unknown, key=token) => {
+      const url = 'http://127.0.0.1:' + port + (payload ? '/v1/pair' : '/v1/status');
+      return (await fetch(url, { method: 'POST', headers: { origin, authorization: 'Bearer ' + key, 'content-type': 'application/json' }, body: JSON.stringify(payload ?? {}) })).status;
+    };
+  };
+  const origin = 'chrome-extension://' + b, old = 'chrome-extension://' + a;
+  const send = await start({ extensionId:a, tokenHash:digest(other) });
+  assert.equal(await send('https://example.org', request), 403);
+  assert.equal(await send(old, request), 403);
+  assert.equal(await send(origin, { ...request, extra:true }), 400);
+  assert.equal(approvals, 0);
+  assert.equal(await send(origin, request), 200);
+  assert.equal(approvals, 1);
+  assert.equal(await send(origin), 200);
+  assert.equal(await send(old), 401);
+  assert.equal(await send(old, undefined, other), 200);
+  const saved = await readFile(join(dir, 'auth.json'), 'utf8');
+  assert.ok(!saved.includes(token));
+  const after = await start(AuthConfig.parse(JSON.parse(saved)));
+  assert.equal(await after(origin), 200);
+  assert.equal(await after(origin, { ...request, tokenHash: digest(other) }), 200);
+  assert.equal(await after(origin), 401);
+  assert.equal(await after(origin, undefined, other), 200);
+});
+test('fresh installation, rejection and pending requests', async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'ft-approve-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const signal = new AbortController().signal;
+  await assert.rejects(pairing(dir, async () => false)(undefined, request, signal), /PAIR_DENIED/);
+  await assert.rejects(readFile(join(dir,'auth.json')), {code:'ENOENT'});
+  const pair = pairing(dir, async () => true);
+  const pending = pair(undefined, request, signal);
+  await assert.rejects(pair(undefined, request, signal), /PAIR_BUSY/);
+  assert.deepEqual((await pending).clients, [request]);
+});
+test('app restart never takes a live or ambiguous lock', async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'ft-lock-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const unlock = await lock(dir);
+  await assert.rejects(lock(dir, true), /SERVER_LOCKED/);
+  await unlock();
+  const file = join(dir,'server.lock');
+  await writeFile(file, 'unreadable', {mode:0o600});
+  await assert.rejects(lock(dir, true), /SERVER_LOCKED/);
+  await writeFile(file, '2147483646');
+  await (await lock(dir,true))();
+});

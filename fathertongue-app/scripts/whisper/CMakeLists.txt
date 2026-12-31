@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.21)
+project(FatherTongueWhisper VERSION 1.9.2 LANGUAGES C CXX)
+# Link the CPU and Metal backends into the helper. No backend search at run time.
+# Applies to the helper and its statically linked backends.
+get_filename_component(APP_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../.." REALPATH)
+add_compile_options("-ffile-prefix-map=${APP_ROOT}=fathertongue-app")
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(WHISPER_USE_SYSTEM_GGML OFF CACHE BOOL "" FORCE)
+set(GGML_BACKEND_DL OFF CACHE BOOL "" FORCE)
+set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
+set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+set(GGML_CCACHE OFF CACHE BOOL "" FORCE)
+set(GGML_METAL ON CACHE BOOL "" FORCE)
+set(GGML_METAL_EMBED_LIBRARY ON CACHE BOOL "" FORCE)
+add_subdirectory("${WHISPER_SOURCE}" upstream EXCLUDE_FROM_ALL)
+add_executable(fathertongue-whisper ../whisper-worker.c)
+target_link_libraries(fathertongue-whisper PRIVATE whisper ggml)

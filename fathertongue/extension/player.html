@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; media-src blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>fathertongue</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icons/brand-48.png" srcset="icons/brand-128.png 2x" width="32" height="32" alt=""><strong>fathertongue</strong></div>
+    <button id="settings" class="quiet">設定</button>
+  </header>
+  <main>
+    <section>
+      <h1>動画ファイルの吹き替え</h1>
+      <p>手元の動画と字幕を選びます。この画面はローカルファイル専用です。</p>
+      <fieldset id="inputs">
+        <label>動画ファイル<input type="file" id="media" accept=".webm,.mp4,.m4v,.mov,.ogv"></label>
+        <label>字幕ファイル<input type="file" id="subtitles" accept=".srt,.vtt"></label>
+        <small>UTF-8 · SRT / WebVTT · ≤ 4 MiB</small>
+        <label class="check"><input type="checkbox" id="rights" autocomplete="off"><span>この動画と字幕を翻訳して利用する権限があります。</span></label>
+        <label class="check"><input type="checkbox" id="save" autocomplete="off"><span>今回の視聴履歴と対訳をこのMacに保存する</span></label>
+        <div id="notes" hidden>
+          <label>ノート名（任意）<input type="text" autocomplete="off" id="name" maxlength="96" dir="auto"></label>
+          <small>保存が認められた場合のみ選択してください。再生した区間の対訳を次回も使います。</small>
+        </div>
+      </fieldset>
+      <button class="primary" id="start" disabled>吹き替えを開始</button>
+      <button id="stop" hidden>吹き替えを停止</button>
+      <div role="status" id="state"></div>
+      <div role="alert" id="notice"></div>
+    </section>
+    <section class="screen">
+      <video id="video" controls playsinline disableremoteplayback preload="metadata"></video>
+      <div id="caption" dir="auto"></div>
+      <p><span class="tag">AI合成音声</span> <span>言語・声・原音の音量はMacの「字幕の吹き替え」で設定できます。</span></p>
+    </section>
+  </main>
+  <script type="module" src="player.js"></script>
+</body>
+</html>

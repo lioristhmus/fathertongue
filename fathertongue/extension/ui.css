@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f5f7;
+  --panel: #fff;
+  --text: #1d1d1f;
+  --muted: #636366;
+  --line: #d1d1d6;
+  --soft: #e5e5ea;
+  --accent: #0064cf;
+  --action: #0071e3;
+  --action-hover: #0062c8;
+  --on-accent: #fff;
+  --error: #ba2720;
+  accent-color: var(--action);
+  font: 14px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1e1e;
+    --panel: #2c2c2e;
+    --text: #f5f5f7;
+    --muted: #b0b0b5;
+    --line: #48484a;
+    --soft: #3a3a3c;
+    --accent: #64afff;
+    --action: #0a6cda;
+    --action-hover: #005fc4;
+    --error: #ff8178;
+  }
+}
+*{box-sizing:border-box}body{margin:0}.popup{width:370px}.options{max-width:760px;margin:45px auto;padding:0 24px}header{padding:22px 22px 19px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.options header{padding:0 0 26px}.brand{display:flex;gap:12px;align-items:center}.mark{font:italic 700 33px/1 Georgia,serif;background:var(--action);color:var(--on-accent);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;padding-right:3px}h1{font-size:20px;font-weight:650;letter-spacing:-.6px;margin:0}.brand p{font-size:10px;margin:1px 0;color:var(--muted)}main{padding:19px 22px}.options main{padding:0}h2{font-size:17px;font-weight:600;margin:0 0 12px}p{margin:8px 0}.connection{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin-bottom:18px;color:var(--muted)}.tag{font-size:10px;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:3px 9px;white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1.25fr;gap:12px;margin-bottom:16px}label{display:block;font-size:12px;color:var(--muted)}select,input,textarea{margin-top:6px;width:100%;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--text);font:inherit;padding:9px 10px}textarea{resize:vertical}button{border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--text);font:inherit;font-size:12px;padding:10px 11px;cursor:pointer;transition:background .15s}button:enabled:hover{background:var(--soft)}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.primary{background:var(--action);border-color:var(--action);color:var(--on-accent);font-weight:600}.primary:enabled:hover{background:var(--action-hover);border-color:var(--action-hover)}.popup>.primary,#translate{width:100%;padding:13px;margin-bottom:10px}.button-row{display:flex;gap:8px}.button-row button{flex:1}.quiet{background:transparent;border-color:transparent;padding:5px 7px;flex:none!important}.progress{margin:17px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}#progress{font-size:12px;color:var(--muted);margin:0 0 11px}.progress button{font-size:11px;padding:7px}#notice{font-size:12px;color:var(--error);min-height:1.6em;overflow-wrap:anywhere}.selection-result{font-size:13px;border-left:2px solid var(--accent);padding:10px;margin-bottom:16px;max-height:220px;overflow:auto;white-space:pre-wrap}footer{font-size:10px;color:var(--muted);margin-top:18px}footer small{display:block;font-size:10px}.options section{padding:28px 0;border-bottom:1px solid var(--line)}.options section p{font-size:13px}.options .fields{margin:16px 0}.options .button-row{margin-top:24px}.hint{font-size:11px!important;color:var(--muted)}.code,pre{display:block;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:10px;border-radius:7px;color:var(--text);font:12px/1.7 ui-monospace,monospace;margin:6px 0 16px}.check{display:flex;gap:10px;align-items:start;color:var(--text);margin-top:18px}.check input{width:16px;margin-top:4px}.options footer{padding-bottom:40px}a{color:var(--accent)}[hidden]{display:none!important}
+footer a{display:block;margin-top:8px}
+
+.model-info{margin:4px 0 8px}.model-info button{color:var(--accent)}.model-info button:disabled{visibility:hidden}.popup .fields:has(>label[hidden])>label{grid-column:1/-1}
+#auto-model{grid-column:1/-1;margin:0 0 -7px}
+#site-model-controls{gap:6px}#site-model{overflow-wrap:anywhere}#site-model-controls>div{display:flex;flex:none}#save-site-model:disabled{display:none}
+
+.options .interface-settings { padding: 18px 0; }
+.options .interface-settings select { max-width: 19em; }
+
+.mac-link a {color:var(--accent);font-weight:600;text-decoration:none}
+.mac-link a:hover {text-decoration:underline}
+.mac-link [hidden], .mac-link[hidden] {display:none!important}
+#pair-info {font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.popup .mac-link {padding:12px 16px;text-align:center;background:var(--soft)}
+
+/* The mask is pure black. Invert only the ink on a dark background. */
+@media (prefers-color-scheme: dark) {
+  header img[src="icons/brand-48.png"] { filter: invert(1); }
+}

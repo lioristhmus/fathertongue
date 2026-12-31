@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>fathertongue test article</title><style>body{font:18px/1.7 system-ui;max-width:700px;margin:50px auto;background:#faf9f4;color:#22332f}h1{font:38px Georgia}a{color:#245748}.invisible{display:none}</style></head><body>
+<nav><p>NAVIGATION MUST NOT BE SENT</p></nav>
+<article><h1>Reading across languages</h1>
+<p id="first">A translation should preserve <a id="original-link" href="#detail">the original link</a><!-- framework marker --><code id="inline-code">INLINE_CODE_SECRET<span hidden>HIDDEN_CODE_SECRET</span></code> and its meaning.</p>
+<p id="second">The result is not zero: 42.<span hidden>HIDDEN SECRET</span><span class="invisible">CSS SECRET</span><span aria-hidden="true">ARIA SECRET</span></p>
+<blockquote><p id="quote">A useful tool should leave the source intact.</p></blockquote>
+<ul><li id="item">Lists retain their structure.</li></ul>
+<p id="unsafe">Render this literally: &lt;img src=x onerror=window.injected=true&gt;</p>
+<form><p>FORM SECRET</p><input value="PASSWORD SECRET"><textarea>TEXTAREA SECRET</textarea></form>
+<div contenteditable="true"><p>EDITOR SECRET</p><div contenteditable="false"><p>ANCESTOR EDITOR SECRET</p></div></div>
+<div hidden><p>HIDDEN BLOCK SECRET</p></div><pre><code>CODE SECRET</code></pre>
+</article><footer><p>FOOTER MUST NOT BE SENT</p></footer>
+<script>document.querySelector('#original-link').addEventListener('click', e=>{e.preventDefault();window.linkWorked=true});</script>
+</body></html>

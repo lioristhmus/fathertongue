@@ -1,0 +1,226 @@
+{
+  "en": {
+    "NSMenuItem": "Translate with fathertongue",
+    "NSMicrophoneUsageDescription": "fathertongue uses the microphone to turn your speech into text at the cursor.",
+    "NSSpeechRecognitionUsageDescription": "This Mac converts speech to text for dictation and audio translation.",
+    "NSAudioCaptureUsageDescription": "fathertongue captures audio from the app you choose to create translated captions and dubbed speech.",
+    "NSScreenCaptureUsageDescription": "To improve spelling, fathertongue reads the text on your screen once when you start dictating or test screen recognition. It doesn’t save screenshots."
+  },
+  "ja": {
+    "NSMenuItem": "fathertongueで翻訳",
+    "NSMicrophoneUsageDescription": "話した内容をカーソルの位置に入力するために、マイクを使います。",
+    "NSSpeechRecognitionUsageDescription": "音声入力と音声翻訳のために、このMacで音声を文字に起こします。",
+    "NSAudioCaptureUsageDescription": "選択したアプリの再生音を取り込み、翻訳した字幕と吹き替え音声を作ります。",
+    "NSScreenCaptureUsageDescription": "固有名詞などの表記を整えるため、音声入力を始めたときや読み取りをテストしたときに、画面の文字を一度だけ読み取ります。スクリーンショットは保存しません。"
+  },
+  "es": {
+    "NSMenuItem": "Traducir con fathertongue",
+    "NSMicrophoneUsageDescription": "Durante el dictado, el micrófono capta tu voz para insertar lo que dices en la posición del cursor.",
+    "NSSpeechRecognitionUsageDescription": "Este Mac transcribe la voz para el dictado y la traducción de audio.",
+    "NSAudioCaptureUsageDescription": "fathertongue captura el audio de la app que elijas para crear subtítulos traducidos y generar el doblaje.",
+    "NSScreenCaptureUsageDescription": "Para mejorar la ortografía, fathertongue lee el texto de la pantalla una vez al iniciar el dictado o probar la lectura de pantalla. No guarda capturas de pantalla."
+  },
+  "fr": {
+    "NSMenuItem": "Traduire avec fathertongue",
+    "NSMicrophoneUsageDescription": "Pendant la dictée, le micro capte votre voix pour insérer le texte dicté à l’emplacement du curseur.",
+    "NSSpeechRecognitionUsageDescription": "Ce Mac transcrit la parole pour la dictée et la traduction audio.",
+    "NSAudioCaptureUsageDescription": "fathertongue capte le son de l’app de votre choix pour créer des sous-titres traduits et une piste de doublage.",
+    "NSScreenCaptureUsageDescription": "Pour améliorer l’orthographe, fathertongue lit le texte à l’écran une fois au début de la dictée ou lors du test de lecture de l’écran. Aucune capture d’écran n’est enregistrée."
+  },
+  "de": {
+    "NSMenuItem": "Mit fathertongue übersetzen",
+    "NSMicrophoneUsageDescription": "Beim Diktieren erfasst das Mikrofon deine Stimme, damit der gesprochene Text an der Cursorposition eingefügt werden kann.",
+    "NSSpeechRecognitionUsageDescription": "Dieser Mac wandelt Sprache für die Diktierfunktion und die Audioübersetzung in Text um.",
+    "NSAudioCaptureUsageDescription": "fathertongue erfasst den Ton der ausgewählten App, um übersetzte Untertitel und eine synchronisierte Tonspur zu erstellen.",
+    "NSScreenCaptureUsageDescription": "Um die Rechtschreibung zu verbessern, liest fathertongue den Bildschirmtext beim Start des Diktats oder beim Test der Texterkennung jeweils einmal. Bildschirmfotos werden nicht gespeichert."
+  },
+  "it": {
+    "NSMenuItem": "Traduci con fathertongue",
+    "NSMicrophoneUsageDescription": "Durante la dettatura, il microfono rileva la tua voce per inserire ciò che dici nella posizione del cursore.",
+    "NSSpeechRecognitionUsageDescription": "Questo Mac trascrive il parlato per la dettatura e la traduzione audio.",
+    "NSAudioCaptureUsageDescription": "fathertongue acquisisce l’audio dell’app che scegli per creare sottotitoli tradotti e una traccia di doppiaggio.",
+    "NSScreenCaptureUsageDescription": "Per migliorare l’ortografia, fathertongue legge una sola volta il testo sullo schermo quando avvii la dettatura o provi il riconoscimento del testo sullo schermo. Le immagini dello schermo non vengono salvate."
+  },
+  "pt": {
+    "NSMenuItem": "Traduzir com fathertongue",
+    "NSMicrophoneUsageDescription": "Durante o ditado, o microfone capta sua voz para inserir o que você diz na posição do cursor.",
+    "NSSpeechRecognitionUsageDescription": "Este Mac transcreve a fala para o ditado e a tradução de áudio.",
+    "NSAudioCaptureUsageDescription": "O fathertongue captura o áudio do app escolhido para criar legendas traduzidas e uma faixa de dublagem.",
+    "NSScreenCaptureUsageDescription": "Para melhorar a ortografia, o fathertongue lê o texto na tela uma vez ao iniciar o ditado ou testar a leitura da tela. As capturas de tela não são salvas."
+  },
+  "ko": {
+    "NSMenuItem": "fathertongue로 번역",
+    "NSMicrophoneUsageDescription": "받아쓰기 중에 마이크로 목소리를 인식해 말한 내용을 커서 위치에 입력합니다.",
+    "NSSpeechRecognitionUsageDescription": "받아쓰기와 오디오 번역을 위해 이 Mac에서 음성을 텍스트로 변환합니다.",
+    "NSAudioCaptureUsageDescription": "fathertongue는 선택한 앱의 오디오를 캡처해 번역된 자막과 더빙 음성을 만듭니다.",
+    "NSScreenCaptureUsageDescription": "맞춤법과 고유 명사 표기를 다듬기 위해 받아쓰기를 시작하거나 화면 읽기를 테스트할 때 화면의 텍스트를 한 번 읽습니다. 화면 이미지는 저장하지 않습니다."
+  },
+  "zh-Hans": {
+    "NSMenuItem": "使用 fathertongue 翻译",
+    "NSMicrophoneUsageDescription": "听写时，麦克风会采集你的声音，以便将你说的内容输入到光标所在位置。",
+    "NSSpeechRecognitionUsageDescription": "这台 Mac 会将语音转写为文字，用于听写和音频翻译。",
+    "NSAudioCaptureUsageDescription": "fathertongue 会采集所选 App 的音频，生成翻译字幕和配音。",
+    "NSScreenCaptureUsageDescription": "为提高拼写准确性，fathertongue 会在开始听写或测试屏幕读取功能时读取一次屏幕上的文字。不会保存截屏。"
+  },
+  "hi": {
+    "NSMenuItem": "fathertongue से अनुवाद करें",
+    "NSMicrophoneUsageDescription": "डिक्टेशन के दौरान माइक्रोफ़ोन आपकी आवाज़ सुनता है, ताकि आप जो बोलें वह कर्सर की जगह पर लिखा जा सके।",
+    "NSSpeechRecognitionUsageDescription": "डिक्टेशन और ऑडियो अनुवाद के लिए यह Mac बोली गई बातों को टेक्स्ट में बदलता है।",
+    "NSAudioCaptureUsageDescription": "fathertongue आपके चुने हुए ऐप से ऑडियो लेकर अनूदित सबटाइटल और डब की गई आवाज़ तैयार करता है।",
+    "NSScreenCaptureUsageDescription": "वर्तनी सुधारने के लिए fathertongue डिक्टेशन शुरू करते समय या स्क्रीन पढ़ने की सुविधा जाँचते समय स्क्रीन का टेक्स्ट एक बार पढ़ता है। स्क्रीनशॉट सहेजे नहीं जाते।"
+  },
+  "ar": {
+    "NSMenuItem": "ترجمة باستخدام fathertongue",
+    "NSMicrophoneUsageDescription": "أثناء الإملاء، يلتقط الميكروفون صوتك لإدراج ما تقوله في موضع المؤشر.",
+    "NSSpeechRecognitionUsageDescription": "يحوّل جهاز Mac هذا الكلام المنطوق إلى نص لأغراض الإملاء والترجمة الصوتية.",
+    "NSAudioCaptureUsageDescription": "يلتقط fathertongue صوت التطبيق الذي تختاره لإنشاء ترجمة نصية ودبلجة صوتية.",
+    "NSScreenCaptureUsageDescription": "لتحسين التهجئة، يقرأ fathertongue النص الظاهر على الشاشة مرة واحدة عند بدء الإملاء أو عند اختبار قراءة الشاشة. لا تُحفظ لقطات الشاشة."
+  },
+  "bg": {
+    "NSMenuItem": "Превод с fathertongue",
+    "NSMicrophoneUsageDescription": "Когато диктувате, микрофонът улавя гласа ви, за да може текстът да се вмъкне на мястото на курсора.",
+    "NSSpeechRecognitionUsageDescription": "Този Mac преобразува речта в текст при диктовка и превод на аудио.",
+    "NSAudioCaptureUsageDescription": "fathertongue улавя звука от избраното приложение, за да създаде преведени субтитри и дублаж.",
+    "NSScreenCaptureUsageDescription": "За да подобри правописа, fathertongue прочита текста на екрана веднъж, когато започнете да диктувате или изпробвате разпознаването на текст от екрана. Екранни снимки не се запазват."
+  },
+  "cs": {
+    "NSMenuItem": "Přeložit pomocí fathertongue",
+    "NSMicrophoneUsageDescription": "Při diktování mikrofon snímá váš hlas, aby se nadiktovaný text vložil na místo kurzoru.",
+    "NSSpeechRecognitionUsageDescription": "Tento Mac převádí řeč na text při diktování a překladu řeči.",
+    "NSAudioCaptureUsageDescription": "fathertongue zachycuje zvuk z vybrané aplikace a vytváří přeložené titulky a dabing.",
+    "NSScreenCaptureUsageDescription": "Pro přesnější zápis slov přečte fathertongue text na obrazovce jednou při zahájení diktování nebo při testu rozpoznávání textu. Snímky obrazovky se neukládají."
+  },
+  "da": {
+    "NSMenuItem": "Oversæt med fathertongue",
+    "NSMicrophoneUsageDescription": "Når du dikterer, opfanger mikrofonen din stemme, så det, du siger, kan indsættes ved markøren.",
+    "NSSpeechRecognitionUsageDescription": "Denne Mac omdanner tale til tekst ved diktering og taleoversættelse.",
+    "NSAudioCaptureUsageDescription": "fathertongue opfanger lyden fra den valgte app for at lave oversatte undertekster og et eftersynkroniseret lydspor.",
+    "NSScreenCaptureUsageDescription": "For at forbedre stavningen læser fathertongue teksten på skærmen én gang, når du begynder at diktere eller tester tekstgenkendelse på skærmen. Skærmbilleder gemmes ikke."
+  },
+  "el": {
+    "NSMenuItem": "Μετάφραση με το fathertongue",
+    "NSMicrophoneUsageDescription": "Όταν υπαγορεύετε, το μικρόφωνο λαμβάνει τη φωνή σας ώστε τα λόγια σας να εισάγονται ως κείμενο στη θέση του δρομέα.",
+    "NSSpeechRecognitionUsageDescription": "Αυτό το Mac μετατρέπει την ομιλία σε κείμενο για την υπαγόρευση και τη μετάφραση ήχου.",
+    "NSAudioCaptureUsageDescription": "Το fathertongue λαμβάνει τον ήχο από την εφαρμογή που επιλέγετε για να δημιουργήσει μεταφρασμένους υπότιτλους και μεταγλώττιση.",
+    "NSScreenCaptureUsageDescription": "Για να βελτιώσει την ορθογραφία, το fathertongue διαβάζει το κείμενο στην οθόνη μία φορά όταν ξεκινάτε την υπαγόρευση ή δοκιμάζετε την αναγνώριση κειμένου στην οθόνη. Δεν αποθηκεύονται στιγμιότυπα οθόνης."
+  },
+  "et": {
+    "NSMenuItem": "Tõlgi rakendusega fathertongue",
+    "NSMicrophoneUsageDescription": "Kui dikteerid, võtab mikrofon su kõne vastu, et öeldu saaks sisestada kursori asukohta.",
+    "NSSpeechRecognitionUsageDescription": "See Mac teisendab kõne tekstiks, et saaksid dikteerida ja kõnet tõlkida.",
+    "NSAudioCaptureUsageDescription": "fathertongue kasutab valitud rakenduse heli, et luua tõlgitud subtiitrid ja dubleeritud heliriba.",
+    "NSScreenCaptureUsageDescription": "Õigekirja parandamiseks loeb fathertongue ekraanil oleva teksti ühe korra, kui alustad dikteerimist või katsetad ekraaniteksti tuvastamist. Ekraanipilte ei salvestata."
+  },
+  "fi": {
+    "NSMenuItem": "Käännä fathertongue-sovelluksella",
+    "NSMicrophoneUsageDescription": "Kun sanelet, mikrofoni poimii puheesi, jotta sanelemasi teksti voidaan lisätä kohdistimen kohdalle.",
+    "NSSpeechRecognitionUsageDescription": "Tämä Mac muuntaa puheen tekstiksi sanelua ja puheen kääntämistä varten.",
+    "NSAudioCaptureUsageDescription": "fathertongue käyttää valitsemasi sovelluksen ääntä käännetyn tekstityksen ja dubatun ääniraidan luomiseen.",
+    "NSScreenCaptureUsageDescription": "Oikeinkirjoituksen parantamiseksi fathertongue lukee näytöllä olevan tekstin kerran, kun aloitat sanelun tai testaat tekstintunnistusta näytöltä. Näyttökuvia ei tallenneta."
+  },
+  "hr": {
+    "NSMenuItem": "Prevedi pomoću aplikacije fathertongue",
+    "NSMicrophoneUsageDescription": "Tijekom diktiranja mikrofon bilježi vaš glas kako bi se izdiktirani tekst umetnuo na mjesto pokazivača.",
+    "NSSpeechRecognitionUsageDescription": "Ovaj Mac pretvara govor u tekst za diktiranje i prijevod govora.",
+    "NSAudioCaptureUsageDescription": "Aplikacija fathertongue snima zvuk iz odabrane aplikacije kako bi izradila prevedene titlove i sinkronizirani zvučni zapis.",
+    "NSScreenCaptureUsageDescription": "Radi točnijeg pisanja fathertongue jednom pročita tekst na zaslonu kad započnete diktiranje ili testirate prepoznavanje teksta. Slike zaslona ne spremaju se."
+  },
+  "hu": {
+    "NSMenuItem": "Fordítás a fathertongue alkalmazással",
+    "NSMicrophoneUsageDescription": "Diktálás közben a mikrofon érzékeli a hangját, hogy az elmondott szöveg a kurzor helyére kerüljön.",
+    "NSSpeechRecognitionUsageDescription": "Ez a Mac szöveggé alakítja a beszédet a diktáláshoz és a beszédfordításhoz.",
+    "NSAudioCaptureUsageDescription": "A fathertongue a kiválasztott alkalmazás hangjából lefordított feliratot és szinkronhangot készít.",
+    "NSScreenCaptureUsageDescription": "A helyesírás javítása érdekében a fathertongue a diktálás indításakor vagy a képernyőn megjelenő szöveg felismerésének tesztelésekor egyszer beolvassa a képernyő szövegét. Képernyőfotót nem ment."
+  },
+  "id": {
+    "NSMenuItem": "Terjemahkan dengan fathertongue",
+    "NSMicrophoneUsageDescription": "Saat Anda mendikte, mikrofon menangkap suara Anda agar ucapan Anda dapat disisipkan sebagai teks di posisi kursor.",
+    "NSSpeechRecognitionUsageDescription": "Mac ini mengubah ucapan menjadi teks untuk dikte dan terjemahan audio.",
+    "NSAudioCaptureUsageDescription": "fathertongue mengambil audio dari aplikasi yang Anda pilih untuk membuat takarir terjemahan dan sulih suara.",
+    "NSScreenCaptureUsageDescription": "Untuk memperbaiki ejaan, fathertongue membaca teks di layar satu kali saat Anda mulai mendikte atau menguji pengenalan teks di layar. Tangkapan layar tidak disimpan."
+  },
+  "lt": {
+    "NSMenuItem": "Versti su „fathertongue“",
+    "NSMicrophoneUsageDescription": "Diktuojant mikrofonas užfiksuoja jūsų balsą, kad padiktuotas tekstas būtų įterptas žymeklio vietoje.",
+    "NSSpeechRecognitionUsageDescription": "Šis „Mac“ paverčia kalbą tekstu, kad galėtumėte diktuoti ir versti kalbą.",
+    "NSAudioCaptureUsageDescription": "„fathertongue“ naudoja pasirinktos programos garsą išverstiems subtitrams ir dubliuotam garso takeliui sukurti.",
+    "NSScreenCaptureUsageDescription": "Kad rašyba būtų tikslesnė, „fathertongue“ vieną kartą perskaito tekstą ekrane, kai pradedate diktuoti arba tikrinate, kaip atpažįstamas tekstas ekrane. Ekrano kopijos nesaugomos."
+  },
+  "lv": {
+    "NSMenuItem": "Tulkot ar fathertongue",
+    "NSMicrophoneUsageDescription": "Diktēšanas laikā mikrofons uztver jūsu balsi, lai teikto varētu ievietot kursora atrašanās vietā.",
+    "NSSpeechRecognitionUsageDescription": "Šis Mac pārvērš runu tekstā diktēšanai un runas tulkošanai.",
+    "NSAudioCaptureUsageDescription": "fathertongue uztver skaņu no izvēlētās lietotnes, lai izveidotu tulkotus subtitrus un dublētu skaņas celiņu.",
+    "NSScreenCaptureUsageDescription": "Lai uzlabotu pareizrakstību, fathertongue vienu reizi nolasa tekstu ekrānā, kad sākat diktēt vai pārbaudāt teksta atpazīšanu ekrānā. Ekrānuzņēmumi netiek saglabāti."
+  },
+  "nl": {
+    "NSMenuItem": "Vertaal met fathertongue",
+    "NSMicrophoneUsageDescription": "Tijdens het dicteren vangt de microfoon je stem op, zodat je woorden op de plek van de cursor worden ingevoegd.",
+    "NSSpeechRecognitionUsageDescription": "Deze Mac zet spraak om in tekst voor dicteren en audiovertaling.",
+    "NSAudioCaptureUsageDescription": "fathertongue gebruikt het geluid van de geselecteerde app om vertaalde ondertitels en een nagesynchroniseerd geluidsspoor te maken.",
+    "NSScreenCaptureUsageDescription": "Om de spelling te verbeteren, leest fathertongue de tekst op het scherm één keer wanneer je begint te dicteren of de tekstherkenning op het scherm test. Schermafbeeldingen worden niet bewaard."
+  },
+  "pl": {
+    "NSMenuItem": "Przetłumacz za pomocą fathertongue",
+    "NSMicrophoneUsageDescription": "Podczas dyktowania mikrofon rejestruje Twój głos, a aplikacja wstawia podyktowany tekst w miejscu kursora.",
+    "NSSpeechRecognitionUsageDescription": "Ten Mac zamienia mowę na tekst na potrzeby dyktowania i tłumaczenia mowy.",
+    "NSAudioCaptureUsageDescription": "fathertongue przechwytuje dźwięk z wybranej aplikacji, aby utworzyć przetłumaczone napisy i dubbing.",
+    "NSScreenCaptureUsageDescription": "Aby poprawić pisownię, fathertongue odczytuje tekst z ekranu raz na początku dyktowania lub podczas testu rozpoznawania tekstu. Zrzuty ekranu nie są zachowywane."
+  },
+  "ro": {
+    "NSMenuItem": "Tradu cu fathertongue",
+    "NSMicrophoneUsageDescription": "În timpul dictării, microfonul îți captează vocea, iar aplicația inserează textul dictat în poziția cursorului.",
+    "NSSpeechRecognitionUsageDescription": "Acest Mac transcrie vorbirea pentru dictare și traducere audio.",
+    "NSAudioCaptureUsageDescription": "fathertongue captează sunetul aplicației selectate pentru a crea subtitrări traduse și o pistă audio dublată.",
+    "NSScreenCaptureUsageDescription": "Pentru a îmbunătăți ortografia, fathertongue citește o singură dată textul de pe ecran la începerea dictării sau la testarea recunoașterii textului. Capturile de ecran nu se salvează."
+  },
+  "ru": {
+    "NSMenuItem": "Перевести с помощью fathertongue",
+    "NSMicrophoneUsageDescription": "Во время диктовки микрофон улавливает ваш голос, а приложение вставляет текст в том месте, где находится курсор.",
+    "NSSpeechRecognitionUsageDescription": "Этот Mac преобразует речь в текст для диктовки и перевода речи.",
+    "NSAudioCaptureUsageDescription": "fathertongue захватывает звук из выбранного приложения, чтобы создать переведённые субтитры и дублированную звуковую дорожку.",
+    "NSScreenCaptureUsageDescription": "Для уточнения написания слов fathertongue один раз считывает текст с экрана в начале диктовки или при проверке распознавания текста. Снимки экрана не сохраняются."
+  },
+  "sk": {
+    "NSMenuItem": "Preložiť pomocou fathertongue",
+    "NSMicrophoneUsageDescription": "Počas diktovania mikrofón sníma váš hlas, aby sa nadiktovaný text vložil na miesto kurzora.",
+    "NSSpeechRecognitionUsageDescription": "Tento Mac prevádza reč na text pri diktovaní a preklade reči.",
+    "NSAudioCaptureUsageDescription": "fathertongue zachytáva zvuk z vybranej apky a vytvára preložené titulky a dabing.",
+    "NSScreenCaptureUsageDescription": "Na spresnenie zápisu slov prečíta fathertongue text na obrazovke raz pri spustení diktovania alebo pri teste rozpoznávania textu. Snímky obrazovky sa neukladajú."
+  },
+  "sl": {
+    "NSMenuItem": "Prevedi z aplikacijo fathertongue",
+    "NSMicrophoneUsageDescription": "Med narekovanjem mikrofon zaznava vaš glas, da se narekovano besedilo vstavi na mesto kazalke.",
+    "NSSpeechRecognitionUsageDescription": "Ta Mac pretvori govor v besedilo za narekovanje in prevajanje govora.",
+    "NSAudioCaptureUsageDescription": "fathertongue zajame zvok iz izbrane aplikacije ter ustvari prevedene podnapise in sinhroniziran zvočni posnetek.",
+    "NSScreenCaptureUsageDescription": "Za natančnejši zapis fathertongue ob začetku narekovanja ali preizkusu prepoznavanja besedila enkrat prebere besedilo na zaslonu. Posnetki zaslona se ne shranijo."
+  },
+  "sv": {
+    "NSMenuItem": "Översätt med fathertongue",
+    "NSMicrophoneUsageDescription": "När du dikterar fångar mikrofonen upp din röst så att det du säger kan infogas som text vid markören.",
+    "NSSpeechRecognitionUsageDescription": "Den här Mac-datorn omvandlar tal till text för diktering och talöversättning.",
+    "NSAudioCaptureUsageDescription": "fathertongue hämtar ljudet från den valda appen för att skapa översatta undertexter och ett dubbat ljudspår.",
+    "NSScreenCaptureUsageDescription": "För att förbättra stavningen läser fathertongue texten på skärmen en gång när du börjar diktera eller testar textigenkänning på skärmen. Inga skärmavbilder sparas."
+  },
+  "tr": {
+    "NSMenuItem": "fathertongue ile çevir",
+    "NSMicrophoneUsageDescription": "Dikte sırasında mikrofon sesinizi alır ve söyledikleriniz imlecin bulunduğu yere metin olarak eklenir.",
+    "NSSpeechRecognitionUsageDescription": "Bu Mac, dikte ve sesli çeviri için konuşmayı metne dönüştürür.",
+    "NSAudioCaptureUsageDescription": "fathertongue, çevrilmiş altyazı ve dublaj oluşturmak için seçtiğiniz uygulamanın sesini alır.",
+    "NSScreenCaptureUsageDescription": "fathertongue, yazımı iyileştirmek için dikteyi başlattığınızda veya metin tanımayı test ettiğinizde ekrandaki metni bir kez okur. Ekran görüntüleri kaydedilmez."
+  },
+  "uk": {
+    "NSMenuItem": "Перекласти за допомогою fathertongue",
+    "NSMicrophoneUsageDescription": "Під час диктування мікрофон вловлює ваш голос, а програма вставляє текст там, де розташований курсор.",
+    "NSSpeechRecognitionUsageDescription": "Цей Mac перетворює мовлення на текст для диктування та перекладу мовлення.",
+    "NSAudioCaptureUsageDescription": "fathertongue отримує звук із вибраної програми, щоб створити перекладені субтитри й дубльовану звукову доріжку.",
+    "NSScreenCaptureUsageDescription": "Щоб уточнити написання слів, fathertongue один раз зчитує текст з екрана на початку диктування або під час перевірки розпізнавання тексту. Знімки екрана не зберігаються."
+  },
+  "vi": {
+    "NSMenuItem": "Dịch bằng fathertongue",
+    "NSMicrophoneUsageDescription": "Khi bạn đọc chính tả, micrô thu giọng nói của bạn để ứng dụng chèn văn bản vào vị trí con trỏ.",
+    "NSSpeechRecognitionUsageDescription": "Máy Mac này chuyển lời nói thành văn bản để đọc chính tả và dịch âm thanh.",
+    "NSAudioCaptureUsageDescription": "fathertongue thu âm thanh từ ứng dụng bạn chọn để tạo phụ đề đã dịch và bản lồng tiếng.",
+    "NSScreenCaptureUsageDescription": "Để cải thiện chính tả, fathertongue đọc văn bản trên màn hình một lần khi bạn bắt đầu đọc chính tả hoặc thử tính năng nhận dạng văn bản. Ảnh chụp màn hình không được lưu."
+  }
+}

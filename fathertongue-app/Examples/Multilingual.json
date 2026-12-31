@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "kind": "term",
+      "language": "en",
+      "trigger": "",
+      "text": "OpenAI",
+      "reading": "open ai",
+      "enabled": true
+    },
+    {
+      "kind": "term",
+      "language": "ja",
+      "trigger": "",
+      "text": "Kotlin",
+      "reading": "コトリン",
+      "enabled": true
+    },
+    {
+      "kind": "replacement",
+      "language": "ja",
+      "trigger": "ファザータン",
+      "text": "fathertongue",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "replacement",
+      "language": "fr",
+      "trigger": "atelier exemple",
+      "text": "Atelier Exemple",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "ja",
+      "trigger": "仕事の署名",
+      "text": "山田 太郎\ninfo@example.org",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "es",
+      "trigger": "mi firma",
+      "text": "Saludos,\nSofía",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "fr",
+      "trigger": "ma signature",
+      "text": "Merci,\nCamille",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "ar",
+      "trigger": "توقيعي",
+      "text": "مريم\ninfo@example.org",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "ko",
+      "trigger": "내 서명",
+      "text": "감사합니다.\n김민수",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "zh",
+      "trigger": "我的签名",
+      "text": "谢谢！\n小林",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "de",
+      "trigger": "meine Unterschrift",
+      "text": "Beste Grüße\nToni",
+      "reading": "",
+      "enabled": true
+    },
+    {
+      "kind": "snippet",
+      "language": "en",
+      "trigger": "my work signature",
+      "text": "Best regards,\nAlex",
+      "reading": "",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+        <string>ja</string>
+        <string>es</string>
+        <string>fr</string>
+        <string>de</string>
+        <string>it</string>
+        <string>pt</string>
+        <string>ko</string>
+        <string>zh-Hans</string>
+        <string>hi</string>
+        <string>ar</string>
+        <string>bg</string>
+        <string>cs</string>
+        <string>da</string>
+        <string>el</string>
+        <string>et</string>
+        <string>fi</string>
+        <string>hr</string>
+        <string>hu</string>
+        <string>id</string>
+        <string>lt</string>
+        <string>lv</string>
+        <string>nl</string>
+        <string>pl</string>
+        <string>ro</string>
+        <string>ru</string>
+        <string>sk</string>
+        <string>sl</string>
+        <string>sv</string>
+        <string>tr</string>
+        <string>uk</string>
+        <string>vi</string>
+    </array>
+    <key>CFBundleDisplayName</key><string>fathertongue.app</string>
+    <key>CFBundleIconFile</key><string>FatherTongue.icns</string>
+    <key>CFBundleExecutable</key><string>fathertongue</string>
+    <key>CFBundleIdentifier</key><string>local.fathertongue.listening</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>fathertongue</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.30.4</string>
+    <key>CFBundleVersion</key><string>93</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSUIElement</key><true/>
+    <key>CFBundleURLTypes</key>
+    <array><dict>
+        <key>CFBundleURLName</key><string>local.fathertongue.launch</string>
+        <key>CFBundleURLSchemes</key><array><string>fathertongue</string></array>
+    </dict></array>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>Translate with fathertongue</string></dict>
+            <key>NSMessage</key><string>translateSelection</string>
+            <key>NSPortName</key><string>fathertongue</string>
+            <key>NSSendTypes</key><array><string>public.utf8-plain-text</string><string>NSStringPboardType</string></array>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSKeyEquivalent</key><dict><key>default</key><string>U</string></dict>
+        </dict>
+    </array>
+    <key>NSScreenCaptureUsageDescription</key><string>To improve spelling, fathertongue reads the text on your screen once when you start dictating or test screen recognition. It doesn’t save screenshots.</string>
+    <key>NSMicrophoneUsageDescription</key><string>fathertongue uses the microphone to turn your speech into text at the cursor.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>fathertongue captures audio from the app you choose to create translated captions and dubbed speech.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>This Mac converts speech to text for dictation and audio translation.</string>
+</dict></plist>

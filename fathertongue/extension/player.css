@@ -1,0 +1,27 @@
+body { max-width: 1280px; margin: auto; padding: 0 clamp(16px, 4vw, 54px) }
+header { padding: 17px 0 }
+main { display: grid; grid-template-columns: minmax(280px, 320px) minmax(0, 1fr); gap: clamp(20px, 4vw, 60px); padding: 36px 0 }
+section, fieldset { min-width: 0 }
+fieldset { border: none; padding: 0; margin: 22px 0 }
+label { margin-top: 12px; font-size: 13px; font-weight: 500 }
+input { font-weight: 400 }
+input[type=file]::file-selector-button { margin-right: 10px; cursor: pointer }
+input[type=checkbox] { flex: 0 0 16px; }
+small, p { display: block; color: var(--muted); font-size: 13px }
+small { margin-top: 6px; font-size: 12px }
+#notes { padding-left: 26px }
+#start, #stop { width: 100%; font-size: 14px }
+#state, #notice { margin-top: 10px; font-size: 13px }
+#state { color: var(--muted) }
+.screen { text-align: center }
+video { display: block; width: 100%; max-height: 74vh; background: #111; border-radius: 12px }
+video:not([src]) { aspect-ratio: 16/9 }
+#caption { margin: 18px auto; max-width: 56ch; overflow-wrap: anywhere; font-size: 18px }
+.tag { display: inline-block; margin-right: 3px }
+@media (max-width: 760px) {
+  main { display: flex; flex-direction: column-reverse; padding: 20px 0 }
+  video { max-height: 40vh }
+}
+#start:disabled { opacity: 1; background: var(--soft); border-color: var(--line); color: var(--muted) }
+.check { cursor: pointer }
+fieldset:disabled .check { cursor: default; color: var(--muted) }

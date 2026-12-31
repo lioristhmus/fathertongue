@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>fathertongue — 設定</title><link rel="stylesheet" href="ui.css"></head>
+<body class="options"><header><div class="brand"><img src="icons/brand-48.png" srcset="icons/brand-128.png 2x" width="44" height="44" alt=""><div><h1>fathertongue</h1><p>必要なページだけを、あなたの言葉で。</p></div></div><span class="tag">設定</span></header>
+<main><section class="mac-link">
+<h2>Macアプリとの接続</h2>
+<p id="paired" role="status" aria-live="polite"></p>
+<div class="button-row">
+<button class="primary" id="pair" hidden>Macに接続</button>
+<a href="fathertongue://open" id="launch" hidden>fathertongueを起動</a>
+<button id="test">接続を確認</button>
+<button id="reset" class="quiet" hidden>接続設定を解除</button>
+</div><p id="pair-info" class="hint" role="status" hidden></p></section><section class="interface-settings"><label>表示言語<select id="interface-language" disabled><option value="ja">日本語</option></select></label></section>
+<section><h2>翻訳の設定</h2><label>翻訳エンジン<select id="engine"><option value="macos">macOS標準翻訳</option><option value="plamo">PLaMo ローカル</option><option value="laya">自動（Laya）</option><option value="openai">ChatGPT</option></select></label><p id="local-note" class="hint" hidden></p><p id="plamo-terms" class="hint" hidden><a href="https://plamo.preferredai.jp/info/plamo-community-license-en" target="_blank" rel="noopener noreferrer">Built with PLaMo</a> · <span>PLaMoの利用条件はMacのモデルカタログで確認できます。</span></p><div class="fields"><label>既定の翻訳先<select id="language"><option value="ja">日本語</option><option value="en">英語</option></select></label><label>既定のモデル<select id="model" disabled><option value="">接続後にモデルを取得します</option></select></label></div>
+<label>表示方法<select id="view-mode"><option value="replace">訳文に置き換え</option><option value="bilingual">原文と対訳</option></select></label><label>翻訳しないサイト<textarea id="excluded" rows="5" spellcheck="false" placeholder="example.com&#10;*.example.org"></textarea></label><p class="hint">1行に1ホスト。*.example.org は配下のサブドメインにも一致します。URLやパスは入力しません。</p></section>
+<section id="cloud-consent">
+<h2>クラウド翻訳</h2>
+<p id="account-status" role="status">Macアプリに接続してください。</p>
+<div class="button-row"><a href="fathertongue://services" id="services">Macの「外部サービス」を開く</a>
+<a href="https://chatgpt.com/settings/usage" id="manage-usage" target="_blank" rel="noreferrer" hidden>ChatGPTの利用枠を確認</a></div>
+<p class="hint">ChatGPTを選んで翻訳すると、選択した文章やスクロールで表示した本文をOpenAIに送信します。自動翻訳はMac内で処理します。</p>
+<label class="check"><input type="checkbox" id="consent"><span>翻訳時に対象テキストがOpenAIへ送られることを確認しました。</span></label>
+</section>
+<div class="button-row"><button id="save" class="primary">設定を保存</button></div><p id="notice" role="status" aria-live="polite"></p><p id="server-status" class="hint"></p>
+</main><script type="module" src="options.js"></script></body></html>

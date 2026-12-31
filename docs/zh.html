@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>fathertongue — 用母语读懂你关心的事。</title>
+  <meta name="description" content="在 Mac 上翻译文章、用母语听没有字幕的视频，还能在各个 App 里听写。fathertongue 免费开源，默认在本机完成语音识别和翻译。">
+  <link rel="icon" sizes="16x16" type="image/png" href="assets/favicon-16.png">
+  <link rel="icon" sizes="32x32" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/app.png">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ja" href="ja.html">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="alternate" hreflang="ko" href="ko.html">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="alternate" hreflang="de" href="de.html">
+  <link rel="alternate" hreflang="pt-BR" href="pt.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <noscript><style>
+    #menu,.tabs,#zoom {display:none}
+    .toolbar {display:block;text-align:center}
+    .feature [role=tabpanel][hidden] {display:block!important;margin-top:40px}
+    @media(max-width:900px){
+      header {position:static}
+      header .wrapper {flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}
+      #links {display:flex;order:3;width:100%;position:static;gap:6px 16px;flex-wrap:wrap;box-shadow:none;border:none;padding:8px 0 10px}
+      #links a {padding:2px 0;font-size:13px;border:none}
+    }
+  </style></noscript>
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header><div class="wrapper">
+    <a class="brand" href="#top" aria-label="fathertongue · 返回顶部"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="菜单"><svg class="i-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <nav aria-label="菜单" id="links">
+      <a href="#how">使用方法</a><a href="#models">模型</a><a href="#setup">开始使用</a><a href="#faq">常见问题</a>
+    </nav>
+    <details id="locale">
+      <summary aria-label="网站语言 · 简体中文"><svg class="i-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4.2" ry="9.7"/><path d="M2.5 12h19"/></svg><span>简体中文</span><svg class="i-select" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="choices">
+          <a href="index.html" lang="en" hreflang="en">English</a>
+          <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+          <a href="ko.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="es.html" lang="es" hreflang="es">Español</a>
+          <a href="fr.html" lang="fr" hreflang="fr">Français</a>
+          <a href="de.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="pt.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+      </div>
+    </details>
+  </div></header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>用母语读懂你关心的事。</h1>
+      <p><span>翻译文章中的一段话。</span> <span>用母语听没有字幕的视频。</span> <span>说出灵感，随时记下。</span></p>
+      <p class="on-device"><span>翻译由<a href="#models">本地大语言模型（LLM）</a>完成。</span> <span>语音识别和朗读也都在你的 Mac 上进行。</span></p>
+      <div class="acquire"><a class="download" data-package="mac" href="#assets">获取 Mac 版<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>免费开源<span class="req-dot"> · </span><span class="req">Apple 芯片 · macOS 26 或更高版本</span></span></div>
+    </section>
+
+    <section id="sample" class="feature" aria-label="Mac 版截图">
+      <div class="toolbar">
+        <span class="screen-label">Mac 版截图</span>
+        <div class="tabs" role="tablist" aria-label="Mac 版截图">
+          <button type="button" role="tab" id="demo-text-tab" aria-controls="demo-text" aria-label="文本翻译" aria-selected="true" tabindex="0"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg><span class="wide">文本翻译</span><span class="narrow">文本翻译</span></button>
+          <button type="button" role="tab" id="demo-audio-tab" aria-controls="demo-audio" aria-label="音频翻译" aria-selected="false" tabindex="-1"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg><span class="wide">音频翻译</span><span class="narrow">音频翻译</span></button>
+          <button type="button" role="tab" id="demo-voice-tab" aria-controls="demo-voice" aria-label="听写" aria-selected="false" tabindex="-1"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg><span class="wide">听写</span><span class="narrow">听写</span></button>
+        </div>
+        <button id="zoom" aria-haspopup="dialog"><svg class="i-zoom" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M15.5 15.5 22 22M7 10h6m-3-3v6"/></svg>放大</button>
+      </div>
+      <figure role="tabpanel" tabindex="0" id="demo-text" aria-labelledby="demo-text-tab">
+        <div class="shot">
+          <img src="assets/zh/text.png" width="2280" height="1408" alt="Mac 版的文本翻译界面，左侧是英文原文，右侧是中文译文。" fetchpriority="high">
+        </div>
+        <figcaption>选中文章或邮件中的一段话，对照阅读原文和译文。 <a class="go-how" href="#guide-text" aria-label="使用方法 · 文本翻译">查看用法<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-audio" aria-labelledby="demo-audio-tab" hidden>
+        <div class="shot">
+          <img src="assets/zh/audio.png" width="2280" height="1408" alt="Safari 中播放的英文音频转写成文字，旁边显示中文译文。原声和译文朗读的音量可以单独调节。" loading="lazy">
+        </div>
+        <figcaption>Mac 可以翻译视频或播客中的对话，用你的母语读出译文。 <a class="go-how" href="#guide-audio" aria-label="使用方法 · 音频翻译">查看用法<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-voice" aria-labelledby="demo-voice-tab" hidden>
+        <div class="shot">
+          <img src="assets/zh/dictation.png" width="2280" height="1408" alt="听写时，Mac 屏幕上的小浮窗会显示你正在说的话。" loading="lazy">
+          <img class="hud" src="assets/zh/hud.png" alt="" loading="lazy">
+        </div>
+        <figcaption>把光标放在备忘录或聊天框里，说出你想写的话。 <a class="go-how" href="#guide-voice" aria-label="使用方法 · 听写">查看用法<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+    </section>
+
+    <section id="how" class="how">
+      <h2>使用方法</h2>
+      <div class="guides">
+        <article class="walk" id="guide-text" tabindex="-1" aria-labelledby="guide-text-heading">
+          <div class="feature-name"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>文本翻译</div>
+          <h3 id="guide-text-heading">只翻译你想读的段落</h3>
+          <p>选中文章或邮件中的文字，点击右键，选择“服务”→“使用 fathertongue 翻译”。也可以将文字直接粘贴到 Mac 版 App。</p>
+          <p>点按“比较模型”，就能对照两种译文，查看各自的翻译用时。</p>
+          <div class="next"><a href="#setup-openclip">用 OpenClip 翻译选中的文字</a><a href="#setup-extension">在 Chrome 中翻译整个网页</a></div>
+        </article>
+        <article class="walk" id="guide-audio" tabindex="-1" aria-labelledby="guide-audio-heading">
+          <div class="feature-name"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>音频翻译</div>
+          <h3 id="guide-audio-heading">没有字幕，也能用母语听</h3>
+          <p>在“音频翻译”中选择播放视频的 App，设置源语言和目标语言。点按“开始音频翻译”，再播放你想听的片段。</p>
+          <p>你可以调低原声音量，保留说话人的声音，也可以将原声静音，只听译文。</p>
+          <div class="next"><a href="#recordings">查找没有字幕的视频</a><a href="#video">为字幕配音并保存翻译笔记</a></div>
+        </article>
+        <article class="walk" id="guide-voice" tabindex="-1" aria-labelledby="guide-voice-heading">
+          <div class="feature-name"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg>听写</div>
+          <h3 id="guide-voice-heading">用语音写笔记、回消息</h3>
+          <p>将光标放在要输入文字的位置，按住右侧的 Command 键（⌘）说话，松开即可输入。想多说一会儿，可以轻按一次开始，再按一次结束。</p>
+          <p>想用另一种语言写作，听写时选择“翻译并插入”。</p>
+          <div class="next"><a href="#dictionary">保存姓名和常用语</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="models" class="section split">
+      <div>
+        <h2>按常用语言选择模型</h2>
+        <p>PLaMo 和 TranslateGemma 等本地大语言模型直接在 Mac 上翻译，无需上传原文。你可以在“模型目录”中分别下载翻译、语音识别和朗读模型。首次使用时，应用默认采用 macOS 内置的翻译模型。</p>
+        <p>听写时，每种语言都可以指定优先使用的模型。例如，日语使用 Haas，其他语言使用多语言版 Whisper。</p>
+        <a class="subtle" href="#languages">查看支持的语言</a>
+      </div>
+      <div class="catalog">
+        <h3><svg class="i-grid" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>部分可用模型</h3>
+        <dl>
+          <div><dt><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>语音识别</dt><dd>macOS · Whisper Large v3 Turbo · Haas-ja-v1.5</dd></div>
+          <div><dt><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>翻译</dt><dd>macOS · TranslateGemma 4B · PLaMo 3 Translate 2B</dd></div>
+          <div><dt><svg class="i-sound" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q6 7 0 14"/></svg>朗读</dt><dd>macOS · Supertonic 3</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section split" id="setup">
+      <div>
+        <h2>开始使用</h2>
+        <p>安装 Mac 版 App 即可使用文本翻译、音频翻译和听写。</p>
+        <div class="acquire"><a class="download" data-package="mac" href="#assets">获取 Mac 版<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a></div>
+      </div>
+      <div class="steps" id="setup-mac"><ol>
+        <li><h3>打开 Mac 版 App</h3><p>解压下载的 ZIP 文件，将 fathertongue 移到“应用程序”文件夹，然后打开。</p>
+          <details id="first-open" class="gate">
+            <summary>如果 macOS 提示无法验证开发者</summary>
+            <p>此版本使用临时签名。请先在 GitHub Releases 确认文件和来源。尝试打开 App 一次，再前往“系统设置”→“隐私与安全性”，找到 fathertongue，点按“仍要打开”并在 Mac 上完成身份验证。 <a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">查看 Apple 的说明</a></p>
+            <p>如果 macOS 提示文件损坏或含有恶意软件，请先停止打开并查看警告信息。 <a href="https://support.apple.com/zh-cn/102445">了解这些警告</a></p>
+          </details>
+        </li>
+        <li><h3>翻译第一句话</h3><p>在“初始设置”中选择母语和源语言，下载需要的语言数据。依次点按“打开文本翻译”和“显示示例”。</p></li>
+        <li><h3>按需开启音频权限</h3><p>翻译视频时，请按提示允许录制系统音频。使用听写时，请允许访问麦克风和辅助功能。</p></li>
+      </ol>
+        <details id="setup-extension" class="add-on">
+          <summary>添加 Chrome 扩展程序，翻译网页和字幕</summary>
+          <div class="acquire"><a class="download" data-package="extension" href="#assets">获取扩展程序<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>Chrome 120+ · ZIP</span></div>
+          <ol>
+            <li><h3>解压扩展程序</h3><p>启动 Mac 版 App，解压扩展程序的 ZIP 文件。将解压出的 extension 文件夹放在“文稿”等固定位置。</p></li>
+            <li><h3>添加到 Chrome</h3><p><code>chrome://extensions</code><br>在 Chrome 中打开上方地址，开启“开发者模式”。点击“加载已解压的扩展程序”，选择 extension 文件夹。</p></li>
+            <li><h3>连接 Mac 版 App</h3><p>在扩展程序中打开“设置”→“连接 Mac”。确认两端的验证码一致后，在 Mac 上点按“允许”。重新加载网页，在扩展程序中选择“翻译此页面”。</p></li>
+          </ol>
+        </details>
+        <details id="setup-openclip" class="add-on">
+          <summary>在 OpenClip 中添加“用 fathertongue 翻译”</summary>
+          <div class="acquire">
+            <a class="download" data-package="openclip" href="downloads/fathertongue-openclip-1.0.6.zip" download>下载 OpenClip 插件<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+            <span>v1.0.6 · ZIP · OpenClip 1.11.0+</span>
+          </div>
+          <ol>
+            <li><h3>打开 OpenClip 和 fathertongue</h3><p>首次使用 OpenClip 时，按照提示在“辅助功能”中允许 OpenClip 访问。</p>
+              <a class="subtle" href="https://github.com/ganeshmshetty/openclip/releases/latest" target="_blank" rel="noopener noreferrer">获取 OpenClip 应用 ↗</a>
+            </li>
+            <li><h3>安装插件</h3><p>解压下载的 ZIP 文件，双击 <code>fathertongue.openclipext</code>，然后点按“安装”。</p></li>
+            <li><h3>选中文字并翻译</h3><p>在文章或邮件中选中一段文字，点按弹出工具栏中的 fathertongue 图标 <img class="action-icon" src="assets/openclip.svg" width="20" height="20" alt="">。原文和译文会并排显示在 fathertongue 中，原来的文字保持不变。</p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="section split" id="faq">
+      <h2>常见问题</h2>
+      <div class="questions">
+        <details id="requirements"><summary>支持哪些 Mac？</summary><p>需要搭载 Apple 芯片并运行 macOS 26 或更高版本的 Mac。可选的浏览器扩展程序需要 Chrome 120 或更高版本。</p></details>
+        <details id="price"><summary>哪些功能可以免费使用？</summary><p>fathertongue 免费开源。在 Mac 上翻译和听写，不限字数和时长，均可免费使用。只有使用可选的 ChatGPT 功能时，才会消耗你的套餐额度或点数。</p></details>
+        <details id="languages"><summary>支持哪些语言？</summary><p>Mac 版提供 32 种界面语言。前往“设置”→“通用”→“App 显示语言”即可切换。</p><p>翻译、语音识别和朗读支持的语言取决于所选模型。请在“模型目录”中查看详情。“母语”是默认的翻译目标语言和听写语言。</p></details>
+        <details id="audio"><summary>视频没有字幕怎么办？</summary><p>对于没有字幕或字幕直接嵌在画面中的视频，可以用“音频翻译”翻译播放的声音。如果 YouTube 或 X 播放器有字幕开关，也可以打开字幕，在 Chrome 扩展程序中选择“开始配音”，听取当前字幕的译文。</p><p><a href="#guide-audio">音频翻译</a> · <a href="#setup-extension">添加 Chrome 扩展程序，翻译网页和字幕</a></p></details>
+        <details id="recordings"><summary>在哪里能找到没有字幕的视频？</summary><p>安装 Mac 版 App 后，在浏览器中打开下面任一维基共享资源视频。在“音频翻译”中选择该浏览器，源语言选英语，并将这个浏览器的其他标签页静音。</p>
+          <ul class="recordings">
+            <li><a href="https://commons.wikimedia.org/wiki/File:White_House_Millennium_Lecture_Series_-_-2_-_Stephen_Hawking.webm" target="_blank" rel="noopener noreferrer">斯蒂芬·霍金在白宫的演讲 ↗</a><small>1998 年。约 28:00 时出现卡西米尔效应示意图。</small></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:1940_X_Ray_Physics_Documentary_By_William_D_Coolidge.webm" target="_blank" rel="noopener noreferrer">威廉·柯立芝讲解 X 射线 ↗</a><small>全长 8 分 45 秒。约 01:35 展示实验装置，04:04 展示 X 射线管示意图。</small></li>
+          </ul>
+        </details>
+        <details id="video"><summary>如何保存翻译笔记，回看某句话？</summary><p>在 Chrome 扩展程序中开始字幕配音前，选择将本次观看记录和译文保存到 Mac。“观看记录”会保留看过的片段的原文、译文和时间点。每次观看时都可以决定是否保存。</p><p>给某句话加星标，就能在“书签”中找到它。为同一视频配音时，可以跳转到那一刻。下次观看时再次选择保存，就能复用时间段、原文、语言和翻译设置都相同的译文。</p></details>
+        <details id="dictionary"><summary>如何听写常用的姓名和短语？</summary><p>在词典里添加姓名的正确写法。在“常用语”中，设置一段简短的口令及其对应的完整文字。两者都支持导入和导出。</p></details>
+        <details id="privacy"><summary>语音和文字在哪里处理？</summary><p>语音识别和翻译默认在你的 Mac 上完成。听写历史记录和屏幕内容参考功能默认关闭。本地使用统计可以随时暂停或删除。</p><p>你可以自行决定是否连接 ChatGPT。在 Mac 应用的“设置”→“外部服务”中连接后，如果使用 ChatGPT 翻译文本或整理听写内容，相关文字会发送给 OpenAI。Chrome 扩展发送网页正文前需要你的许可。网页自动翻译在 Mac 上完成。</p></details>
+        <details id="update"><summary>如何更新？</summary><p>退出 fathertongue，替换“应用程序”文件夹中的旧版本，然后在“初始设置”中检查权限。要更新扩展程序，请在原来的位置替换文件夹，再前往 chrome://extensions 重新加载。</p></details>
+      </div>
+    </section>
+    <section class="end">
+      <h2>从一句话开始。</h2>
+      <a class="download" data-package="mac" href="#assets">获取 Mac 版<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrapper">
+    <div>
+      <a class="brand" href="#top" aria-label="fathertongue · 返回顶部"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+      <span>免费开源 · <a href="assets/LICENSE.txt">MIT</a></span>
+      <a href="#privacy">隐私</a>
+      <a class="back" href="#top" aria-label="返回顶部"><svg class="i-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credits">
+      <details id="assets"><summary>发布文件 · 0.30.4</summary>
+        <p>在 GitHub Releases 的“Assets”下选择需要的文件。</p>
+        <ul>
+          <li>Mac 版 App · <code>fathertongue-0.30.4-mac-arm64.zip</code></li>
+          <li>Chrome 扩展程序 · <code>fathertongue-extension-0.30.4.zip</code></li>
+          <li>OpenClip 插件 · <a data-package="openclip" href="downloads/fathertongue-openclip-1.0.6.zip" download><code>fathertongue-openclip-1.0.6.zip</code></a></li>
+          <li>校验和 · <code>SHA256SUMS.txt</code></li>
+        </ul>
+      </details>
+      <span lang="en">Built with PLaMo.</span>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="Mac 版截图">
+    <button type="button" id="close" aria-label="关闭" title="关闭"><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="scroll"><div class="shot"></div></div>
+  </dialog>
+</body>
+</html>

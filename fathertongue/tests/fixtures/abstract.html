@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+body{font:16px/1.5 system-ui;max-width:760px;margin:20px auto}.katex-mathml{display:none}
+</style></head><body><main>
+<section><h2>Abstract</h2><span id="abstract"><span style="white-space:pre-wrap">Let </span><span><span class="katex" id="formula"><span class="katex-mathml"><math><semantics><mi>O</mi><annotation encoding="application/x-tex">O_3 + LOCAL_FORMULA_SECRET</annotation></semantics></math></span><span aria-hidden="true">O<sub>3</sub></span></span></span><span style="white-space:pre-wrap"> be a finite graph. This abstract uses nested spans instead of a paragraph element, while retaining an inline formula and its existing mathematical rendering.</span></span></section>
+<div id="direct">A second article passage uses a plain div with enough continuous prose to be read as a paragraph. It should appear exactly once in the translation request.</div>
+<p id="native">This semantic paragraph contains native MathML <math id="native-formula"><msub><mi>O</mi><mn>3</mn></msub></math> and its formula must remain the same DOM object after translation and restoration.</p>
+<span id="short">A short label</span>
+<nav><div>NAVIGATION SECRET. This long navigation label must not become an article paragraph just because it is wrapped in a generic div.</div></nav>
+<form><span>FORM SECRET. This long form text must stay excluded even when generic span wrappers can be considered as article prose.</span></form>
+<div contenteditable="true">EDITOR SECRET. This editable text is deliberately long enough to pass the prose threshold but must never be translated.</div>
+<div hidden>HIDDEN SECRET. This hidden generic wrapper is long enough to pass the prose threshold and must never be translated or displayed.</div>
+<div translate="no">EXCLUDED SECRET. This explicitly excluded text is long enough to pass the prose threshold but must never be translated.</div>
+</main></body></html>

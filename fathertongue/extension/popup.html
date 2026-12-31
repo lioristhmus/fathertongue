@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>fathertongue</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="popup">
+  <header>
+    <div class="identity">
+      <img src="icons/brand-48.png" srcset="icons/brand-128.png 2x" width="34" height="34" alt="">
+      <div><h1>fathertongue</h1><span id="auto-host" class="host"></span></div>
+    </div>
+    <button id="settings" class="quiet">設定</button>
+  </header>
+  <main>
+    <section class="mac-link" id="mac-link" hidden>
+      <a href="fathertongue://open" id="launch">fathertongueを起動</a>
+      <button id="pair" class="primary">Macに接続</button>
+    </section>
+    <section id="captions" class="page-card" aria-labelledby="captions-title" hidden>
+      <div class="page-label"><span id="captions-title">字幕の吹き替え</span><span class="hint">AI合成音声</span></div>
+      <p id="captions-status" class="hint" role="status"></p>
+      <label class="check"><input id="captions-save" type="checkbox" autocomplete="off"><span>今回の視聴履歴と対訳をこのMacに保存する</span></label>
+      <div class="page-actions"><button id="captions-toggle" disabled>吹き替えを開始</button></div>
+    </section>
+    <section class="page-card" aria-label="現在のページ">
+      <div class="page-label"><span id="activity-indicator" class="activity-indicator" aria-hidden="true"></span><span id="page-status">ページを確認中</span></div>
+      <p id="progress" class="hint" role="status"></p>
+      <div class="page-actions">
+        <button id="translate" class="primary" disabled>このページを翻訳</button>
+        <button id="stop" class="primary stop" hidden>翻訳を停止</button>
+        <button id="toggle" hidden>原文を表示</button>
+      </div>
+      <p id="retry" class="hint" role="status"></p>
+      <p id="notice" role="status"></p>
+      <div id="selection-result" class="selection-result" hidden></div>
+    </section>
+
+    <section class="translation-options" aria-label="翻訳の設定">
+      <div class="fields">
+        <label>翻訳モデル<select id="model" disabled><option value="">モデルを確認中</option></select></label>
+        <label>翻訳先<select id="language"><option value="ja">日本語</option><option value="en">英語</option></select></label>
+      </div>
+      <p class="connection" id="connection" role="status">接続を確認中</p>
+      <div class="model-site" id="site-model-controls" hidden>
+        <span id="site-model" class="hint"></span>
+        <div><button id="save-site-model" class="quiet" disabled>このサイトに保存</button><button id="clear-site-model" class="quiet" aria-label="このサイトのモデル設定を解除" hidden>解除</button></div>
+      </div>
+      <div id="auto-controls" class="site-auto">
+        <label>サイトの自動翻訳
+          <select id="auto-site" disabled>
+            <option value="inherit">全体の設定に従う</option>
+            <option value="on">このサイトを常に翻訳</option>
+            <option value="off">このサイトを翻訳しない</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <button id="player" class="quiet">動画と字幕ファイルを開く…</button>
+
+    <details class="more">
+      <summary>表示方法とその他の設定</summary>
+      <div class="more-content">
+        <div class="fields">
+          <label>表示方法<select id="view-mode"><option value="replace">訳文に置き換え</option><option value="bilingual">原文と対訳</option></select></label>
+          <label>全体の自動翻訳<select id="auto-global" disabled><option value="off">常時オフ（手動）</option><option value="on">常時オン</option></select></label>
+        </div>
+        <label>自動翻訳の翻訳先<select id="auto-language" disabled><option value="ja">日本語</option></select></label>
+        <p id="auto-model" class="hint"></p>
+        <div class="connection model-info"><span id="default-model"></span><button id="save-default" class="quiet" disabled>全体の既定にする</button></div>
+        <div class="button-row sub-actions">
+          <button id="selection" disabled>選択文を翻訳</button>
+          <button id="additional" disabled>追加部分を翻訳</button>
+          <button id="remove" disabled>訳文を削除</button>
+        </div>
+      </div>
+    </details>
+    <footer>
+      <span id="usage"></span>
+      <a id="services" href="fathertongue://services" hidden>Macの「外部サービス」を開く</a>
+      <a id="manage-usage" href="https://chatgpt.com/settings/usage" target="_blank" rel="noreferrer" hidden>ChatGPTの利用枠を確認</a>
+    </footer>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

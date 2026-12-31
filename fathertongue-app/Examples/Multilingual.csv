@@ -1,0 +1,21 @@
+﻿kind,language,trigger,text,reading,enabled
+term,en,,OpenAI,open ai,true
+term,ja,,Kotlin,コトリン,true
+replacement,ja,ファザータン,fathertongue,,true
+replacement,fr,atelier exemple,Atelier Exemple,,true
+snippet,ja,仕事の署名,"山田 太郎
+info@example.org",,true
+snippet,es,mi firma,"Saludos,
+Sofía",,true
+snippet,fr,ma signature,"Merci,
+Camille",,true
+snippet,ar,توقيعي,"مريم
+info@example.org",,true
+snippet,ko,내 서명,"감사합니다.
+김민수",,true
+snippet,zh,我的签名,"谢谢！
+小林",,true
+snippet,de,meine Unterschrift,"Beste Grüße
+Toni",,true
+snippet,en,my work signature,"Best regards,
+Alex",,true
