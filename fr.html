@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>fathertongue — Explorez dans votre langue.</title>
+  <meta name="description" content="Traduisez des textes, écoutez des vidéos dans votre langue même sans sous-titres et dictez dans vos apps. fathertongue est une app Mac gratuite et open source. Par défaut, votre Mac assure la reconnaissance vocale et la traduction.">
+  <link rel="icon" sizes="16x16" type="image/png" href="assets/favicon-16.png">
+  <link rel="icon" sizes="32x32" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/app.png">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ja" href="ja.html">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="alternate" hreflang="ko" href="ko.html">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="alternate" hreflang="de" href="de.html">
+  <link rel="alternate" hreflang="pt-BR" href="pt.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <noscript><style>
+    #menu,.tabs,#zoom {display:none}
+    .toolbar {display:block;text-align:center}
+    .feature [role=tabpanel][hidden] {display:block!important;margin-top:40px}
+    @media(max-width:900px){
+      header {position:static}
+      header .wrapper {flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}
+      #links {display:flex;order:3;width:100%;position:static;gap:6px 16px;flex-wrap:wrap;box-shadow:none;border:none;padding:8px 0 10px}
+      #links a {padding:2px 0;font-size:13px;border:none}
+    }
+  </style></noscript>
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header><div class="wrapper">
+    <a class="brand" href="#top" aria-label="fathertongue · Retour en haut"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg class="i-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <nav aria-label="Menu" id="links">
+      <a href="#how">Mode d’emploi</a><a href="#models">Modèles</a><a href="#setup">Premiers pas</a><a href="#faq">Questions fréquentes</a>
+    </nav>
+    <details id="locale">
+      <summary aria-label="Langue du site · Français"><svg class="i-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4.2" ry="9.7"/><path d="M2.5 12h19"/></svg><span>Français</span><svg class="i-select" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="choices">
+          <a href="index.html" lang="en" hreflang="en">English</a>
+          <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="ko.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="es.html" lang="es" hreflang="es">Español</a>
+          <a href="fr.html" lang="fr" hreflang="fr" aria-current="page">Français</a>
+          <a href="de.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="pt.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+      </div>
+    </details>
+  </div></header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>Explorez dans votre langue.</h1>
+      <p><span>Traduisez un passage.</span> <span>Écoutez une vidéo dans votre langue, même sans sous-titres.</span> <span>Dictez une note.</span></p>
+      <p class="on-device"><span>La traduction s’appuie sur des <a href="#models">modèles de langue locaux (LLM)</a>.</span> <span>Tout se passe sur votre Mac, de la reconnaissance à la synthèse vocale.</span></p>
+      <div class="acquire"><a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Télécharger pour Mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>Gratuite et open source<span class="req-dot"> · </span><span class="req">Puce Apple · macOS 26 ou ultérieur</span></span></div>
+    </section>
+
+    <section id="sample" class="feature" aria-label="Captures sur Mac">
+      <div class="toolbar">
+        <span class="screen-label">Captures sur Mac</span>
+        <div class="tabs" role="tablist" aria-label="Captures sur Mac">
+          <button type="button" role="tab" id="demo-text-tab" aria-controls="demo-text" aria-label="Traduction de texte" aria-selected="true" tabindex="0"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg><span class="wide">Traduction de texte</span><span class="narrow">Texte</span></button>
+          <button type="button" role="tab" id="demo-audio-tab" aria-controls="demo-audio" aria-label="Traduction audio" aria-selected="false" tabindex="-1"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg><span class="wide">Traduction audio</span><span class="narrow">Audio</span></button>
+          <button type="button" role="tab" id="demo-voice-tab" aria-controls="demo-voice" aria-label="Dictée" aria-selected="false" tabindex="-1"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg><span class="wide">Dictée</span><span class="narrow">Dictée</span></button>
+        </div>
+        <button id="zoom" aria-haspopup="dialog"><svg class="i-zoom" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M15.5 15.5 22 22M7 10h6m-3-3v6"/></svg>Agrandir</button>
+      </div>
+      <figure role="tabpanel" tabindex="0" id="demo-text" aria-labelledby="demo-text-tab">
+        <div class="shot">
+          <img src="assets/fr/text.png" width="2280" height="1408" alt="L’app Mac affiche le texte anglais à gauche et sa traduction française à droite." fetchpriority="high">
+        </div>
+        <figcaption>Lisez un extrait d’article ou d’e-mail et sa traduction côte à côte. <a class="go-how" href="#guide-text" aria-label="Mode d’emploi · Traduction de texte">Voir le mode d’emploi<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-audio" aria-labelledby="demo-audio-tab" hidden>
+        <div class="shot">
+          <img src="assets/fr/audio.png" width="2280" height="1408" alt="L’app affiche la transcription en anglais de l’audio de Safari et sa traduction en français. Le volume de chaque voix se règle séparément." loading="lazy">
+        </div>
+        <figcaption>Votre Mac traduit les paroles d’une vidéo ou d’un podcast et lit la traduction à voix haute dans votre langue. <a class="go-how" href="#guide-audio" aria-label="Mode d’emploi · Traduction audio">Voir le mode d’emploi<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-voice" aria-labelledby="demo-voice-tab" hidden>
+        <div class="shot">
+          <img src="assets/fr/dictation.png" width="2280" height="1408" alt="Une petite fenêtre flottante affiche les mots au fil de la dictée sur Mac." loading="lazy">
+          <img class="hud" src="assets/fr/hud.png" alt="" loading="lazy">
+        </div>
+        <figcaption>Placez le curseur dans une note ou une conversation et dictez votre texte. <a class="go-how" href="#guide-voice" aria-label="Mode d’emploi · Dictée">Voir le mode d’emploi<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+    </section>
+
+    <section id="how" class="how">
+      <h2>Mode d’emploi</h2>
+      <div class="guides">
+        <article class="walk" id="guide-text" tabindex="-1" aria-labelledby="guide-text-heading">
+          <div class="feature-name"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>Traduction de texte</div>
+          <h3 id="guide-text-heading">Traduire au fil de la lecture</h3>
+          <p>Sélectionnez un passage dans un article ou un e-mail. Faites un clic droit et choisissez Services → Traduire avec fathertongue. Vous pouvez aussi coller le texte dans l’app Mac.</p>
+          <p>Choisissez Comparer les modèles pour voir deux traductions du même texte et le temps qu’a pris chacune.</p>
+          <div class="next"><a href="#setup-openclip">Traduire une sélection avec OpenClip</a><a href="#setup-extension">Traduire des pages entières dans Chrome</a></div>
+        </article>
+        <article class="walk" id="guide-audio" tabindex="-1" aria-labelledby="guide-audio-heading">
+          <div class="feature-name"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>Traduction audio</div>
+          <h3 id="guide-audio-heading">Écouter sans sous-titres</h3>
+          <p>Dans Traduction audio, sélectionnez l’app qui lit la vidéo, puis la langue source et la langue cible. Cliquez sur Démarrer la traduction audio et lancez la lecture au moment qui vous intéresse.</p>
+          <p>Baissez le volume de la voix d’origine pour la garder en fond ou coupez-la pour n’entendre que la traduction.</p>
+          <div class="next"><a href="#recordings">Trouver des vidéos sans sous-titres</a><a href="#video">Doubler une vidéo à partir des sous-titres et garder des notes</a></div>
+        </article>
+        <article class="walk" id="guide-voice" tabindex="-1" aria-labelledby="guide-voice-heading">
+          <div class="feature-name"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg>Dictée</div>
+          <h3 id="guide-voice-heading">Dicter une note ou un message</h3>
+          <p>Placez le curseur là où vous voulez écrire. Maintenez la touche Commande de droite (⌘) pendant que vous parlez, puis relâchez-la pour insérer le texte. Pour une dictée plus longue, appuyez une fois pour commencer et une autre pour terminer.</p>
+          <p>Pour écrire dans une autre langue, choisissez Traduire et insérer pendant la dictée.</p>
+          <div class="next"><a href="#dictionary">Enregistrer des noms et des formules</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="models" class="section split">
+      <div>
+        <h2>Des modèles adaptés à vos langues</h2>
+        <p>Des modèles locaux comme PLaMo et TranslateGemma traduisent sur votre Mac sans envoyer le texte à un serveur. Dans le catalogue, téléchargez les modèles de traduction, de reconnaissance et de synthèse vocales qui vous conviennent. Au premier lancement, l’app utilise le modèle de traduction intégré à macOS.</p>
+        <p>Pour la dictée, vous pouvez définir un modèle préféré par langue. Par exemple, utilisez Haas pour le japonais et la version multilingue de Whisper pour les autres langues.</p>
+        <a class="subtle" href="#languages">Voir les langues prises en charge</a>
+      </div>
+      <div class="catalog">
+        <h3><svg class="i-grid" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Exemples de modèles disponibles</h3>
+        <dl>
+          <div><dt><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>Reconnaissance vocale</dt><dd>macOS · Whisper Large v3 Turbo · Haas-ja-v1.5</dd></div>
+          <div><dt><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>Traduction</dt><dd>macOS · TranslateGemma 4B · PLaMo 3 Translate 2B</dd></div>
+          <div><dt><svg class="i-sound" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q6 7 0 14"/></svg>Lecture à voix haute</dt><dd>macOS · Supertonic 3</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section split" id="setup">
+      <div>
+        <h2>Premiers pas</h2>
+        <p>L’app Mac propose la traduction de texte, la traduction audio et la dictée.</p>
+        <div class="acquire"><a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Télécharger pour Mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a></div>
+      </div>
+      <div class="steps" id="setup-mac"><ol>
+        <li><h3>Ouvrez l’app Mac</h3><p>Décompressez le fichier ZIP, déplacez fathertongue dans le dossier Applications et ouvrez l’app.</p>
+          <details id="first-open" class="gate">
+            <summary>Si macOS demande de vérifier l’identité du développeur</summary>
+            <p>Cette version utilise une signature ad hoc. Vérifiez le fichier et sa provenance sur GitHub Releases. Essayez d’ouvrir l’app une première fois. Dans Réglages Système → Confidentialité et sécurité, choisissez Ouvrir quand même pour fathertongue et confirmez votre identité sur le Mac. <a href="https://support.apple.com/fr-fr/guide/mac-help/mh40616/mac">Instructions d’Apple</a></p>
+            <p>Si macOS signale un fichier endommagé ou un logiciel malveillant, interrompez l’ouverture et consultez l’alerte. <a href="https://support.apple.com/fr-fr/102445">Comprendre ces alertes</a></p>
+          </details>
+        </li>
+        <li><h3>Traduisez votre première phrase</h3><p>Dans Configuration initiale, choisissez votre langue maternelle et la langue source. Téléchargez les données linguistiques nécessaires. Cliquez sur Ouvrir la traduction de texte, puis sur Afficher un exemple.</p></li>
+        <li><h3>Configurez l’audio au besoin</h3><p>Pour traduire une vidéo, autorisez l’enregistrement de l’audio du système. Pour dicter, autorisez l’accès au micro et aux fonctions d’accessibilité.</p></li>
+      </ol>
+        <details id="setup-extension" class="add-on">
+          <summary>Ajouter l’extension Chrome pour traduire les pages et les sous-titres</summary>
+          <div class="acquire"><a class="download" data-package="extension" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-extension-0.30.4.zip" download>Télécharger l’extension<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>Chrome 120+ · ZIP</span></div>
+          <ol>
+            <li><h3>Décompressez l’extension</h3><p>Lancez l’app Mac. Décompressez le fichier ZIP de l’extension et conservez le dossier extension dans un emplacement fixe, par exemple dans Documents.</p></li>
+            <li><h3>Ajoutez-la à Chrome</h3><p><code>chrome://extensions</code><br>Ouvrez l’adresse ci-dessus dans Chrome. Activez le mode développeur, cliquez sur Charger l’extension non empaquetée et choisissez le dossier extension.</p></li>
+            <li><h3>Connectez-la à l’app Mac</h3><p>Dans l’extension, ouvrez Réglages → Connecter au Mac. Si les codes correspondent, cliquez sur Autoriser sur votre Mac. Actualisez la page et choisissez Traduire cette page dans l’extension.</p></li>
+          </ol>
+        </details>
+        <details id="setup-openclip" class="add-on">
+          <summary>Ajouter « Traduire avec fathertongue » à OpenClip</summary>
+          <div class="acquire">
+            <a class="download" data-package="openclip" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip" download>Télécharger le module<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+            <span>v1.0.6 · ZIP · OpenClip 1.11.0+</span>
+          </div>
+          <ol>
+            <li><h3>Ouvrez OpenClip et fathertongue</h3><p>À la première utilisation, suivez les instructions pour autoriser OpenClip dans les réglages d’accessibilité.</p>
+              <a class="subtle" href="https://github.com/ganeshmshetty/openclip/releases/latest" target="_blank" rel="noopener noreferrer">Télécharger l’app OpenClip ↗</a>
+            </li>
+            <li><h3>Installez le module</h3><p>Décompressez le fichier ZIP, double-cliquez sur <code>fathertongue.openclipext</code>, puis choisissez « Installer ».</p></li>
+            <li><h3>Sélectionnez le texte à traduire</h3><p>Dans un article ou un e-mail, sélectionnez un passage et cliquez sur l’icône de fathertongue <img class="action-icon" src="assets/openclip.svg" width="20" height="20" alt=""> dans la barre qui apparaît. Le texte d’origine reste intact. Il s’affiche à côté de sa traduction dans fathertongue.</p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="section split" id="faq">
+      <h2>Questions fréquentes</h2>
+      <div class="questions">
+        <details id="requirements"><summary>Quels Mac sont compatibles ?</summary><p>Utilisez un Mac avec puce Apple sous macOS 26 ou ultérieur. L’extension facultative nécessite Chrome 120 ou ultérieur.</p></details>
+        <details id="price"><summary>Quelles fonctions sont gratuites ?</summary><p>fathertongue est une app gratuite et open source. La traduction et la dictée sur votre Mac sont gratuites, quels que soient la longueur du texte et le temps passé. L’intégration facultative de ChatGPT utilise le quota de votre forfait ou vos crédits.</p></details>
+        <details id="languages"><summary>Quelles langues puis-je utiliser ?</summary><p>L’interface de l’app Mac existe en 32 langues. Pour en changer, ouvrez Réglages → Général → Langue de l’interface.</p><p>Les langues disponibles pour la traduction, la reconnaissance vocale et la lecture à voix haute dépendent du modèle. Consultez le Catalogue de modèles. Le réglage Langue maternelle détermine la langue par défaut de la dictée et la langue cible des traductions.</p></details>
+        <details id="audio"><summary>Et si la vidéo n’a pas de sous-titres ?</summary><p>Si les sous-titres sont absents ou incrustés dans l’image, utilisez Traduction audio pour traduire les paroles. Si le lecteur YouTube ou X propose des sous-titres, activez-les puis choisissez Démarrer le doublage dans l’extension Chrome pour en écouter la traduction au fil de la lecture.</p><p><a href="#guide-audio">Traduction audio</a> · <a href="#setup-extension">Ajouter l’extension Chrome pour traduire les pages et les sous-titres</a></p></details>
+        <details id="recordings"><summary>Où trouver une vidéo sans sous-titres ?</summary><p>Après avoir installé l’app Mac, ouvrez l’un de ces enregistrements sur Wikimedia Commons. Dans Traduction audio, choisissez votre navigateur et sélectionnez l’anglais comme langue source. Coupez le son des autres onglets de ce navigateur.</p>
+          <ul class="recordings">
+            <li><a href="https://commons.wikimedia.org/wiki/File:White_House_Millennium_Lecture_Series_-_-2_-_Stephen_Hawking.webm" target="_blank" rel="noopener noreferrer">Conférence de Stephen Hawking à la Maison-Blanche ↗</a><small>1998. Un schéma de l’effet Casimir apparaît vers 28:00.</small></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:1940_X_Ray_Physics_Documentary_By_William_D_Coolidge.webm" target="_blank" rel="noopener noreferrer">Les rayons X expliqués par William Coolidge ↗</a><small>Durée de 8 min 45 s. On voit le matériel à 01:35 et le schéma du tube à rayons X à 04:04.</small></li>
+          </ul>
+        </details>
+        <details id="video"><summary>Comment garder des notes et retrouver un passage ?</summary><p>Avant de lancer le doublage des sous-titres dans l’extension Chrome, choisissez d’enregistrer l’historique et les traductions sur votre Mac. L’Historique de visionnage conserve le texte d’origine des passages regardés, leur traduction et les repères temporels. Vous décidez à chaque visionnage.</p><p>Marquez une phrase d’une étoile pour la retrouver dans Signets. Pendant le doublage de la même vidéo, vous pouvez revenir à cet instant. Si vous activez à nouveau l’enregistrement, l’app reprend les traductions dont les repères, le texte, les langues et les réglages de traduction correspondent.</p></details>
+        <details id="dictionary"><summary>Comment dicter les noms et les phrases que j’utilise souvent ?</summary><p>Ajoutez les noms au dictionnaire avec leur orthographe exacte. Dans Blocs de texte, associez une courte formule orale à un texte plus long. Vous pouvez importer et exporter les deux listes.</p></details>
+        <details id="privacy"><summary>Où mes données sont-elles traitées ?</summary><p>Par défaut, votre Mac assure la reconnaissance vocale et la traduction. L’historique de dictée et la prise en compte du contenu de l’écran sont désactivés au départ. Vous pouvez suspendre ou effacer les statistiques d’utilisation locales à tout moment.</p><p>La connexion à ChatGPT est facultative. Si vous le connectez dans Réglages → Services externes sur votre Mac et l’utilisez pour traduire un texte ou corriger une dictée, l’app envoie ce texte à OpenAI. L’extension Chrome vous demande votre accord avant de transmettre le texte d’une page. La traduction automatique des pages s’effectue sur votre Mac.</p></details>
+        <details id="update"><summary>Comment installer une mise à jour ?</summary><p>Quittez fathertongue, remplacez l’app dans Applications et vérifiez les autorisations dans Configuration initiale. Pour mettre à jour l’extension, remplacez son dossier au même endroit puis cliquez sur Actualiser dans chrome://extensions.</p></details>
+      </div>
+    </section>
+    <section class="end">
+      <h2>Commencez par une phrase.</h2>
+      <a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Télécharger pour Mac<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrapper">
+    <div>
+      <a class="brand" href="#top" aria-label="fathertongue · Retour en haut"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+      <span>Gratuite et open source · <a href="assets/LICENSE.txt">MIT</a></span>
+      <a href="#privacy">Confidentialité</a>
+      <a class="back" href="#top" aria-label="Retour en haut"><svg class="i-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credits">
+      <details id="assets"><summary>Fichiers de la version · 0.30.4</summary>
+        <p>Dans la rubrique Assets de GitHub Releases, choisissez le fichier dont vous avez besoin.</p>
+        <ul>
+          <li>App Mac · <code>fathertongue-0.30.4-mac-arm64.zip</code></li>
+          <li>Extension Chrome · <code>fathertongue-extension-0.30.4.zip</code></li>
+          <li>Module pour OpenClip · <a data-package="openclip" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip" download><code>fathertongue-openclip-1.0.6.zip</code></a></li>
+          <li>Sommes de contrôle · <a data-package="checksums" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/SHA256SUMS.txt" download><code>SHA256SUMS.txt</code></a></li>
+        </ul>
+      </details>
+      <span lang="en">Built with PLaMo.</span>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="Captures sur Mac">
+    <button type="button" id="close" aria-label="Fermer" title="Fermer"><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="scroll"><div class="shot"></div></div>
+  </dialog>
+</body>
+</html>

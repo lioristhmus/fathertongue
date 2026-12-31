@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>fathertongue — 知りたいことを、母語で。</title>
+  <meta name="description" content="記事の一節を訳す。字幕のない動画を母語で聴く。思いついたことを声で書く。fathertongueは、音声認識と翻訳を手元のMacで行う、無料のオープンソースアプリです。">
+  <link rel="icon" sizes="16x16" type="image/png" href="assets/favicon-16.png">
+  <link rel="icon" sizes="32x32" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/app.png">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ja" href="ja.html">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="alternate" hreflang="ko" href="ko.html">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="alternate" hreflang="de" href="de.html">
+  <link rel="alternate" hreflang="pt-BR" href="pt.html">
+  <link rel="stylesheet" href="assets/site.css">
+  <noscript><style>
+    #menu,.tabs,#zoom {display:none}
+    .toolbar {display:block;text-align:center}
+    .feature [role=tabpanel][hidden] {display:block!important;margin-top:40px}
+    @media(max-width:900px){
+      header {position:static}
+      header .wrapper {flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}
+      #links {display:flex;order:3;width:100%;position:static;gap:6px 16px;flex-wrap:wrap;box-shadow:none;border:none;padding:8px 0 10px}
+      #links a {padding:2px 0;font-size:13px;border:none}
+    }
+  </style></noscript>
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ</a>
+  <header><div class="wrapper">
+    <a class="brand" href="#top" aria-label="fathertongue · トップへ"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="メニュー"><svg class="i-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <nav aria-label="メニュー" id="links">
+      <a href="#how">使い方</a><a href="#models">モデル</a><a href="#setup">はじめ方</a><a href="#faq">よくある質問</a>
+    </nav>
+    <details id="locale">
+      <summary aria-label="サイトの表示言語 · 日本語"><svg class="i-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4.2" ry="9.7"/><path d="M2.5 12h19"/></svg><span>日本語</span><svg class="i-select" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="choices">
+          <a href="index.html" lang="en" hreflang="en">English</a>
+          <a href="ja.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+          <a href="zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+          <a href="ko.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="es.html" lang="es" hreflang="es">Español</a>
+          <a href="fr.html" lang="fr" hreflang="fr">Français</a>
+          <a href="de.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="pt.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+      </div>
+    </details>
+  </div></header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>知りたいことを、母語で。</h1>
+      <p><span>記事の一節を訳す。</span> <span>字幕のない動画を母語で聴く。</span> <span>思いついたことを声で書く。</span></p>
+      <p class="on-device"><span>翻訳は<a href="#models">ローカルLLM</a>で。</span> <span>音声認識も読み上げも、手元のMacで完結します。</span></p>
+      <div class="acquire"><a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Mac版をダウンロード<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>無料・オープンソース<span class="req-dot"> · </span><span class="req">Appleシリコン · macOS 26以降</span></span></div>
+    </section>
+
+    <section id="sample" class="feature" aria-label="Macアプリの画面例">
+      <div class="toolbar">
+        <span class="screen-label">Macアプリの画面例</span>
+        <div class="tabs" role="tablist" aria-label="Macアプリの画面例">
+          <button type="button" role="tab" id="demo-text-tab" aria-controls="demo-text" aria-label="テキスト翻訳" aria-selected="true" tabindex="0"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg><span class="wide">テキスト翻訳</span><span class="narrow">テキスト翻訳</span></button>
+          <button type="button" role="tab" id="demo-audio-tab" aria-controls="demo-audio" aria-label="音声翻訳" aria-selected="false" tabindex="-1"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg><span class="wide">音声翻訳</span><span class="narrow">音声翻訳</span></button>
+          <button type="button" role="tab" id="demo-voice-tab" aria-controls="demo-voice" aria-label="音声入力" aria-selected="false" tabindex="-1"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg><span class="wide">音声入力</span><span class="narrow">音声入力</span></button>
+        </div>
+        <button id="zoom" aria-haspopup="dialog"><svg class="i-zoom" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M15.5 15.5 22 22M7 10h6m-3-3v6"/></svg>拡大</button>
+      </div>
+      <figure role="tabpanel" tabindex="0" id="demo-text" aria-labelledby="demo-text-tab">
+        <div class="shot">
+          <img src="assets/ja/text.png" width="2280" height="1408" alt="テキスト翻訳の画面。左に英語の原文、右に日本語の訳文が並んでいます。" fetchpriority="high">
+        </div>
+        <figcaption>記事やメールの一節を選ぶと、原文と訳文が並びます。 <a class="go-how" href="#guide-text" aria-label="使い方 · テキスト翻訳">使い方を見る<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-audio" aria-labelledby="demo-audio-tab" hidden>
+        <div class="shot">
+          <img src="assets/ja/audio.png" width="2280" height="1408" alt="音声翻訳の画面。Safariで再生中の英語と日本語訳が並び、原音と訳音声の音量を別々に調整できます。" loading="lazy">
+        </div>
+        <figcaption>動画やポッドキャストの音声をMacが翻訳し、母語で読み上げます。 <a class="go-how" href="#guide-audio" aria-label="使い方 · 音声翻訳">使い方を見る<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+      <figure role="tabpanel" tabindex="0" id="demo-voice" aria-labelledby="demo-voice-tab" hidden>
+        <div class="shot">
+          <img src="assets/ja/dictation.png" width="2280" height="1408" alt="音声入力の画面。話した言葉が小さなウインドウに表示されています。" loading="lazy">
+          <img class="hud" src="assets/ja/hud.png" alt="" loading="lazy">
+        </div>
+        <figcaption>話すだけで、メモやチャットのカーソル位置に文章を入力できます。 <a class="go-how" href="#guide-voice" aria-label="使い方 · 音声入力">使い方を見る<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></figcaption>
+      </figure>
+    </section>
+
+    <section id="how" class="how">
+      <h2>使い方</h2>
+      <div class="guides">
+        <article class="walk" id="guide-text" tabindex="-1" aria-labelledby="guide-text-heading">
+          <div class="feature-name"><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>テキスト翻訳</div>
+          <h3 id="guide-text-heading">読みたい一節を選んで訳す</h3>
+          <p>記事やメールの一節を選んで右クリックし、「サービス」→「fathertongueで翻訳」を選びます。Macアプリに文章を直接貼り付けても訳せます。</p>
+          <p>「モデルを比較」で、同じ原文に対する2つの訳と翻訳にかかった時間を見比べられます。</p>
+          <div class="next"><a href="#setup-openclip">OpenClipで選んだ文章を訳す</a><a href="#setup-extension">Chrome拡張でページ全体を訳す</a></div>
+        </article>
+        <article class="walk" id="guide-audio" tabindex="-1" aria-labelledby="guide-audio-heading">
+          <div class="feature-name"><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>音声翻訳</div>
+          <h3 id="guide-audio-heading">字幕のない動画を母語で聴く</h3>
+          <p>「音声翻訳」で、動画を再生するアプリと翻訳元・翻訳先の言語を選びます。「音声翻訳を開始」を押し、聴きたい場面を再生します。</p>
+          <p>話し手の声を少し残すことも、原音を消して訳文だけを聴くこともできます。</p>
+          <div class="next"><a href="#recordings">字幕のない動画の例を見る</a><a href="#video">字幕から吹き替えて対訳を残す</a></div>
+        </article>
+        <article class="walk" id="guide-voice" tabindex="-1" aria-labelledby="guide-voice-heading">
+          <div class="feature-name"><svg class="i-mic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg>音声入力</div>
+          <h3 id="guide-voice-heading">メモやチャットに声で書く</h3>
+          <p>入力欄にカーソルを置き、右の⌘キーを押しながら話します。キーを離すと文章が入ります。長く話すときは、一度押して開始し、もう一度押して終了します。</p>
+          <p>別の言語で書くときは、話している間に「翻訳して入力」を選びます。</p>
+          <div class="next"><a href="#dictionary">人名や定型文を登録する</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="models" class="section split">
+      <div>
+        <h2>言語に合わせて
+モデルを選ぶ</h2>
+        <p>PLaMoやTranslateGemmaなどのローカルLLMは、原文を外部に送らず、Macの中で翻訳します。「モデルカタログ」から、翻訳、音声認識、読み上げに使うモデルをそれぞれ追加できます。初期設定ではmacOS標準の翻訳を使います。</p>
+        <p>音声入力では、よく使う言語ごとに優先するモデルを指定できます。たとえば、日本語はHaas、それ以外は多言語版のWhisperという組み合わせです。</p>
+        <a class="subtle" href="#languages">表示言語と翻訳できる言語について</a>
+      </div>
+      <div class="catalog">
+        <h3><svg class="i-grid" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>使えるモデルの例</h3>
+        <dl>
+          <div><dt><svg class="i-wave" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>音声認識</dt><dd>macOS · Whisper Large v3 Turbo · Haas-ja-v1.5</dd></div>
+          <div><dt><svg class="i-languages" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13M8 2v3M4 8c1 3 4 6 8 8M12 5c-1 4-4 9-9 11m9 6 5-12 5 12m-8-4h6"/></svg>翻訳</dt><dd>macOS · TranslateGemma 4B · PLaMo 3 Translate 2B</dd></div>
+          <div><dt><svg class="i-sound" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q6 7 0 14"/></svg>読み上げ</dt><dd>macOS · Supertonic 3</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section split" id="setup">
+      <div>
+        <h2>はじめ方</h2>
+        <p>テキスト翻訳、音声翻訳、音声入力は、Macアプリだけで使えます。</p>
+        <div class="acquire"><a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Mac版をダウンロード<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a></div>
+      </div>
+      <div class="steps" id="setup-mac"><ol>
+        <li><h3>Macアプリを開く</h3><p>ダウンロードしたZIPファイルを開き、fathertongueを「アプリケーション」フォルダに移して起動します。</p>
+          <details id="first-open" class="gate">
+            <summary>開発元の確認が表示されたら</summary>
+            <p>Mac版は仮署名です。GitHub Releasesで配布元とファイルを確認します。アプリを一度開いてから、「システム設定」→「プライバシーとセキュリティ」でfathertongueの「このまま開く」を選び、Macで認証します。 <a href="https://support.apple.com/ja-jp/guide/mac-help/mh40616/mac">Appleの手順</a></p>
+            <p>破損やマルウェアの警告が出たときは開くのを中止し、警告の内容を確認してください。 <a href="https://support.apple.com/ja-jp/102445">警告についてのAppleの説明</a></p>
+          </details>
+        </li>
+        <li><h3>最初の一文を訳す</h3><p>「初期設定」で母国語と翻訳元の言語を選び、必要な言語データをダウンロードします。「テキスト翻訳を開く」→「例文を表示」の順に押します。</p></li>
+        <li><h3>音声を使うときの準備</h3><p>動画を訳すときはシステムオーディオの録音を、声で書くときはマイクとアクセシビリティの使用を許可します。</p></li>
+      </ol>
+        <details id="setup-extension" class="add-on">
+          <summary>ページ全体や字幕を訳すには、Chrome拡張を追加</summary>
+          <div class="acquire"><a class="download" data-package="extension" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-extension-0.30.4.zip" download>拡張機能をダウンロード<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a><span>Chrome 120+ · ZIP</span></div>
+          <ol>
+            <li><h3>拡張機能を展開する</h3><p>Macアプリを起動します。拡張機能のZIPを開き、展開した extension フォルダを「書類」などに置きます。</p></li>
+            <li><h3>Chromeに追加する</h3><p><code>chrome://extensions</code><br>上のアドレスをChromeで開き、「デベロッパー モード」をオンにします。「パッケージ化されていない拡張機能を読み込む」を押し、extension フォルダを選びます。</p></li>
+            <li><h3>Macアプリに接続する</h3><p>拡張機能の「設定」→「Macに接続」を押します。両方の確認コードが一致したらMacで「許可」を押します。ページを再読み込みし、拡張機能で「このページを翻訳」を選びます。</p></li>
+          </ol>
+        </details>
+        <details id="setup-openclip" class="add-on">
+          <summary>OpenClipに翻訳機能を追加</summary>
+          <div class="acquire">
+            <a class="download" data-package="openclip" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip" download>プラグインをダウンロード<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+            <span>v1.0.6 · ZIP · OpenClip 1.11.0+</span>
+          </div>
+          <ol>
+            <li><h3>OpenClipとfathertongueを起動</h3><p>OpenClipを初めて使うときは、案内に沿って「アクセシビリティ」でOpenClipを許可します。</p>
+              <a class="subtle" href="https://github.com/ganeshmshetty/openclip/releases/latest" target="_blank" rel="noopener noreferrer">OpenClip本体を入手 ↗</a>
+            </li>
+            <li><h3>プラグインを追加する</h3><p>ZIPを展開し、<code>fathertongue.openclipext</code> をダブルクリックして「インストール」を選びます。</p></li>
+            <li><h3>文章を選んで翻訳する</h3><p>記事やメールの一節を選び、ポップアップの本のアイコン <img class="action-icon" src="assets/openclip.svg" width="20" height="20" alt=""> を押します。元の文章を変えずに、原文と訳文を見比べられます。</p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="section split" id="faq">
+      <h2>よくある質問</h2>
+      <div class="questions">
+        <details id="requirements"><summary>どのMacで使えますか？</summary><p>Appleシリコン搭載のMacで、macOS 26以降をお使いください。拡張機能はChrome 120以降に対応しています。</p></details>
+        <details id="price"><summary>無料でどこまで使えますか？</summary><p>fathertongueは無料のオープンソースアプリです。Macでの翻訳や音声入力に、文字数や時間に応じた料金はかかりません。ChatGPTを使う場合は、プランの利用枠やクレジットを消費します。</p></details>
+        <details id="languages"><summary>どの言語で使えますか？</summary><p>Macアプリの表示言語は32言語です。「設定」→「一般」→「アプリの表示言語」で切り替えます。</p><p>翻訳、音声認識、読み上げに使える言語はモデルごとに異なります。「モデルカタログ」で確認できます。「母国語」は翻訳先と音声入力の初期値です。</p></details>
+        <details id="audio"><summary>字幕の有無で使い方はどう変わりますか？</summary><p>字幕がない動画や映像に字幕が焼き込まれた動画は、Macの音声翻訳で再生音から訳せます。YouTubeやXのプレーヤーで字幕をオンにできる場合は、Chrome拡張の「吹き替えを開始」で再生中の字幕を訳して聴くこともできます。</p><p><a href="#guide-audio">音声翻訳</a> · <a href="#setup-extension">ページ全体や字幕を訳すには、Chrome拡張を追加</a></p></details>
+        <details id="recordings"><summary>字幕のない動画で試すには？</summary><p>Macアプリをインストールしたら、下の映像をブラウザで開き、「音声翻訳」でそのブラウザを選びます。翻訳元を英語にして、同じブラウザのほかのタブは消音しておきましょう。どちらの映像もWikimedia Commonsで開きます。</p>
+          <ul class="recordings">
+            <li><a href="https://commons.wikimedia.org/wiki/File:White_House_Millennium_Lecture_Series_-_-2_-_Stephen_Hawking.webm" target="_blank" rel="noopener noreferrer">スティーヴン・ホーキングの講演 ↗</a><small>1998年。28分ごろにカシミール効果の図が出てきます。</small></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:1940_X_Ray_Physics_Documentary_By_William_D_Coolidge.webm" target="_blank" rel="noopener noreferrer">ウィリアム・クーリッジのX線解説 ↗</a><small>8分45秒。1分35秒ごろに実験装置、4分4秒ごろにX線管の図が出てきます。</small></li>
+          </ul>
+        </details>
+        <details id="video"><summary>翻訳ノートを保存して、あとから見返すには？</summary><p>Chrome拡張で字幕の吹き替えを始める前に「今回の視聴履歴と対訳をこのMacに保存する」をオンにします。見た区間の原文、訳文、再生時刻が「視聴履歴」に残ります。保存は視聴ごとに選べます。</p><p>発言に星を付けると「ブックマーク」から探せます。同じ動画を吹き替えているときは、その場面に移動できます。次回も保存を選ぶと、区間・原文・言語・翻訳設定が一致した訳を再利用できます。</p></details>
+        <details id="dictionary"><summary>よく使う名前や文章を音声入力するには？</summary><p>名前は正しい表記で辞書に登録します。「スニペット」では、短い合図と入力したい文章を登録できます。辞書もスニペットもファイルで読み込み・書き出しができます。</p></details>
+        <details id="privacy"><summary>音声や文章はどこで処理されますか？</summary><p>標準設定では、音声認識と翻訳はMac上で行います。音声入力の履歴保存と画面の参照は初期状態でオフです。利用統計はMac内で集計し、いつでも停止・削除できます。</p><p>ChatGPTとの連携は任意です。Macアプリの「設定」→「外部サービス」で接続し、テキスト翻訳や音声入力後の文章整形にChatGPTを使うと、対象の文章をOpenAIに送ります。Chrome拡張でページ本文を送るには、別途許可が必要です。ページの自動翻訳はMacで行います。</p></details>
+        <details id="update"><summary>新しいバージョンに更新するには？</summary><p>fathertongueを終了し、「アプリケーション」内のアプリを新版に置き換えます。「初期設定」でアクセス権を確認します。Chrome拡張は同じ場所にあるフォルダを置き換え、chrome://extensions で再読み込みします。</p></details>
+      </div>
+    </section>
+    <section class="end">
+      <h2>まずは、一文から。</h2>
+      <a class="download" data-package="mac" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-0.30.4-mac-arm64.zip" download>Mac版をダウンロード<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14m-6-6 6 6 6-6M4 21h16"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrapper">
+    <div>
+      <a class="brand" href="#top" aria-label="fathertongue · トップへ"><img width="32" height="32" src="assets/mark.png" alt="">fathertongue</a>
+      <span>無料・オープンソース · <a href="assets/LICENSE.txt">MIT</a></span>
+      <a href="#privacy">プライバシー</a>
+      <a class="back" href="#top" aria-label="トップへ"><svg class="i-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credits">
+      <details id="assets"><summary>配布ファイル · 0.30.4</summary>
+        <p>GitHub Releasesの「Assets」で、用途に合わせてファイルを選びます。</p>
+        <ul>
+          <li>Macアプリ · <code>fathertongue-0.30.4-mac-arm64.zip</code></li>
+          <li>Chrome拡張 · <code>fathertongue-extension-0.30.4.zip</code></li>
+          <li>OpenClip用プラグイン · <a data-package="openclip" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/fathertongue-openclip-1.0.6.zip" download><code>fathertongue-openclip-1.0.6.zip</code></a></li>
+          <li>ファイルの照合 · <a data-package="checksums" href="https://github.com/lioristhmus/fathertongue/releases/download/v0.30.4/SHA256SUMS.txt" download><code>SHA256SUMS.txt</code></a></li>
+        </ul>
+      </details>
+      <span lang="en">Built with PLaMo.</span>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="Macアプリの画面例">
+    <button type="button" id="close" aria-label="閉じる" title="閉じる"><svg class="i-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="scroll"><div class="shot"></div></div>
+  </dialog>
+</body>
+</html>
